@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-10-29",
-      "pickedAt": "2026-10-30T01:43:29.636Z",
-      "slugs": [
-        "distyl-ai-engineer-uk-94ca69",
-        "cisco-wd5-cisco-careers-software-engineer-563171",
-        "coinbase-staff-machine-learning-engineer-compliance-automation-platform-9a01f4",
-        "tmobile-wd1-external-sr-ai-engineer-7bcd9f",
-        "fiserv-wd5-ext-principal-ai-engineer-8b9cd8"
-      ]
-    },
-    {
       "date": "2026-10-30",
       "pickedAt": "2026-10-31T01:40:31.314Z",
       "slugs": [
@@ -328,6 +317,13 @@
         "graphcore-staff-research-scientist-e75796",
         "ciandt-job-32717-ai-engineer-brazil-c40a1d",
         "bolna-product-engineer-voice-ai-42d6ca"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "pickedAt": "2026-11-29T23:42:53.889Z",
+      "slugs": [
+        "payoneer-ai-native-pod-leader-payoneer-r-d-4bd694"
       ]
     }
   ]
