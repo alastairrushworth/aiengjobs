@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-10-30",
-      "pickedAt": "2026-10-31T01:40:31.314Z",
-      "slugs": [
-        "salesforce-wd12-external-career-site-software-engineering-smts-1303f1",
-        "verizon-wd12-verizon-careers-engineer-i-systems-engineering-dc5e69",
-        "fis-wd5-searchjobs-engineer-senior-artificial-intelligence-agentic-ai-python-llm-5-to-8-years-pune-bang-afeecf",
-        "fis-wd5-searchjobs-engineer-lead-artificial-intelligence-agentic-ai-python-llm-8-to-10-years-pune-banga-e4d846",
-        "cisco-wd5-cisco-careers-software-engineer-758f18"
-      ]
-    },
-    {
       "date": "2026-10-31",
       "pickedAt": "2026-11-01T00:01:09.746Z",
       "slugs": [
@@ -324,6 +313,17 @@
       "pickedAt": "2026-11-29T23:42:53.889Z",
       "slugs": [
         "payoneer-ai-native-pod-leader-payoneer-r-d-4bd694"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "pickedAt": "2026-12-01T03:14:37.310Z",
+      "slugs": [
+        "perplexity-member-of-technical-staff-software-engineer-training-infrastructure-5e2b5e",
+        "netic-software-engineer-intern-267061",
+        "spacex-model-engineer-rl-inference-04a107",
+        "snowflake-forward-deployed-engineer-e6658c",
+        "beaconai-staff-applied-ai-engineer-agentic-systems-703f13"
       ]
     }
   ]
