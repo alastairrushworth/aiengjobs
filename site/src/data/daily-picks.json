@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-10-31",
-      "pickedAt": "2026-11-01T00:01:09.746Z",
-      "slugs": [
-        "sierra-research-intern-a632a2",
-        "samsara-director-gtm-ai-engineering-8822fb",
-        "supabase-software-engineer-ai-tooling-infrastructure-33fc4c",
-        "statestreet-wd1-global-lead-full-stack-engineer-assistant-vice-president-f26b51",
-        "statestreet-wd1-global-senior-full-stack-engineer-assistant-vice-president-5a7253"
-      ]
-    },
-    {
       "date": "2026-11-01",
       "pickedAt": "2026-11-01T23:56:18.980Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "spacex-model-engineer-rl-inference-04a107",
         "snowflake-forward-deployed-engineer-e6658c",
         "beaconai-staff-applied-ai-engineer-agentic-systems-703f13"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "pickedAt": "2026-12-02T01:35:32.802Z",
+      "slugs": [
+        "fis-wd5-searchjobs-engineer-senior-artificial-intelligence-machine-learning-9e9fc2",
+        "fis-wd5-searchjobs-engineer-lead-artificial-intelligence-machine-learning-8-to-12-years-bangalore-6b40bd",
+        "snorkelai-research-internship-rl-b76606",
+        "fis-wd5-searchjobs-engineer-lead-artificial-intelligence-machine-learning-87dd06",
+        "mirage-software-engineer-agents-b55745"
       ]
     }
   ]
