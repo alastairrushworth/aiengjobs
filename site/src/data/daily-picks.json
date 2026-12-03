@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-01",
-      "pickedAt": "2026-11-01T23:56:18.980Z",
-      "slugs": [
-        "tensordyne-senior-software-engineer-ml-inference-numerics-b87af6",
-        "tensordyne-working-student-llm-inference-performance-e64c19",
-        "cisco-wd5-cisco-careers-software-engineer-hybrid-449aa3",
-        "salesforce-wd12-external-career-site-lead-forward-deployed-engineer-italian-speaking-e8ea60",
-        "kastle-technical-lead-swe-24299c"
-      ]
-    },
-    {
       "date": "2026-11-02",
       "pickedAt": "2026-11-03T00:45:43.658Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "snorkelai-research-internship-rl-b76606",
         "fis-wd5-searchjobs-engineer-lead-artificial-intelligence-machine-learning-87dd06",
         "mirage-software-engineer-agents-b55745"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "pickedAt": "2026-12-03T01:17:11.408Z",
+      "slugs": [
+        "spacex-sr-model-engineer-rl-inference-3736be",
+        "zoominfo-senior-software-engineer-ai-platform-1d48ac",
+        "sumologic-senior-software-engineer-i-0cfd20",
+        "nagarro1-associate-principal-engineer-ai-architect-49083c",
+        "spacex-sr-model-engineer-rl-training-framework-d6e68c"
       ]
     }
   ]
