@@ -1,7 +1,7 @@
 <svg width="344" height="341" viewBox="0 0 344 341" xmlns="http://www.w3.org/2000/svg">
 <style>
         path { fill: #000; }
-        @media (prefers-color-scheme: dark) {
+        @media not all {
             path { fill: #FFF; }
         }
 </style>

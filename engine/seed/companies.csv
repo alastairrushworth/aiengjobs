@@ -953,7 +953,7 @@ Arcade AI,ashby,arcadeai,arcade.dev,early
 Attio,ashby,attio,attio.com,growth
 Aveni,ashby,aveni,aveni.ai,early
 Basecamp Research,ashby,basecamp-research,basecamp-research.com,early
-Beacon AI,ashby,beaconai,beacon.ai,growth
+Beacon AI,ashby,beaconai,beaconai.co,growth
 Blissway,ashby,blissway,blissway.com,early
 Bolna AI,ashby,bolna,bolna.ai,early
 Broccoli AI,ashby,broccoli,broccoli.com,growth
@@ -1009,7 +1009,7 @@ Spade,ashby,spade,spade.com,growth
 StackOne,ashby,stackone,stackone.com,early
 Tacto,ashby,tacto,tacto.ai,growth
 Telli,ashby,telli,telli.com,growth
-The Bot Company,ashby,thebotcompany,thebotcompany.com,early
+The Bot Company,ashby,thebotcompany,bot.co,early
 Thought Machine,ashby,thought-machine,thoughtmachine.net,growth
 Two Dots,ashby,two-dots,twodots.com,growth
 Ultralytics,ashby,ultralytics,ultralytics.com,growth
@@ -1287,11 +1287,11 @@ Albedo Space,greenhouse,albedo,albedo.com,early
 ApartmentIQ,greenhouse,apartmentiq,apartmentiq.com,growth
 Apollo.io,greenhouse,apolloio,apollo.io,growth
 Arc Institute,greenhouse,arcinstitute,arcinstitute.org,early
-Argmax,greenhouse,argmax,argmax.com,early
+Argmax,greenhouse,argmax,argmaxinc.com,early
 Astera Labs,greenhouse,asteralabs,asteralabs.com,late
 Attentive,greenhouse,attentive,attentive.com,growth
 Augment Computing,greenhouse,augmentcomputing,augment.dev,early
-Axiom,greenhouse,axiom,axiom.com,early
+Axiom,greenhouse,axiom,axiomlaw.com,early
 Axiomatic AI,greenhouse,axiomaticai,axiomatic.ai,early
 Axonius,greenhouse,axonius,axonius.com,growth
 Baidu,greenhouse,baidu,baidu.com,growth
@@ -1305,7 +1305,7 @@ C3 AI,greenhouse,c3iot,c3.ai,growth
 CarbonChain,greenhouse,carbonchain,carbonchain.com,early
 Carrot Fertility,greenhouse,carrotfertility,carrotfertility.com,early
 Cavnue,greenhouse,cavnue,cavnue.com,early
-Charlie Health,greenhouse,charliehealth,charliehealth.ai,late
+Charlie Health,greenhouse,charliehealth,charliehealth.com,late
 Clarity AI,greenhouse,clarityai,clarity.ai,early
 ClickHouse,ashby,clickhouse,clickhouse.com,late
 Climate X,greenhouse,climatex,climatex.com,early
@@ -1313,15 +1313,15 @@ Clover Health,greenhouse,cloverhealth,cloverhealth.com,growth
 Cloverly,greenhouse,cloverly,cloverly.com,early
 Cockroach Labs,greenhouse,cockroachlabs,cockroachlabs.com,growth
 Corelight,greenhouse,corelight,corelight.com,growth
-Coursera,greenhouse,coursera,coursera.com,growth
+Coursera,greenhouse,coursera,coursera.org,growth
 Cribl,greenhouse,cribl,cribl.com,growth
 Culture Amp,greenhouse,cultureamp,cultureamp.com,growth
-DataCamp,greenhouse,datacamp,datacamp.co,growth
+DataCamp,greenhouse,datacamp,datacamp.com,growth
 Degreed,greenhouse,degreed,degreed.com,early
 Descope,greenhouse,descope,descope.com,early
 DevRev,greenhouse,devrev,devrev.ai,growth
 Dialpad,greenhouse,dialpad,dialpad.com,growth
-Divergent Technologies,greenhouse,divergent,divergenttechnologies.com,growth
+Divergent Technologies,greenhouse,divergent,divergent3d.com,growth
 Domino Data Lab,greenhouse,dominodatalab,dominodatalab.com,early
 Doppel,greenhouse,doppel,doppel.com,growth
 Druva,greenhouse,druva,druva.com,growth
@@ -1338,15 +1338,15 @@ Formic,greenhouse,formic,formic.com,growth
 FourKites,greenhouse,fourkites,fourkites.io,early
 Generate Biomedicines,greenhouse,generatebiomedicines,generatebiomedicines.com,early
 Ginkgo Bioworks,greenhouse,ginkgobioworks,ginkgobioworks.com,early
-Globalization Partners,greenhouse,globalizationpartners,globalizationpartners.com,growth
+Globalization Partners,greenhouse,globalizationpartners,globalization-partners.com,growth
 GoStudent,greenhouse,gostudent,gostudent.ai,growth
-Grafana Labs,greenhouse,grafanalabs,grafanalabs.com,late
+Grafana Labs,greenhouse,grafanalabs,grafana.com,late
 Greenhouse Software,greenhouse,greenhouse,greenhouse.com,early
 Grover,greenhouse,grover,grover.com,early
 Groww,greenhouse,groww,groww.io,early
 Guild Education,greenhouse,guild,guild.com,early
 HawkEye 360,greenhouse,hawkeye360,hawkeye360.com,early
-Honeycomb,greenhouse,honeycomb,honeycomb.ai,early
+Honeycomb,greenhouse,honeycomb,honeycomb.io,early
 Inceptive,greenhouse,inceptive,inceptive.life,early
 Instabase,greenhouse,instabase,instabase.com,early
 InStride,greenhouse,instride,instride.com,early
@@ -1359,10 +1359,10 @@ Karat,greenhouse,karat,karat.ai,early
 Karya,greenhouse,karya,karya.in,growth
 Krafton,greenhouse,krafton,krafton.ai,growth
 Ledgy,greenhouse,ledgy,ledgy.com,early
-Legion Technologies,greenhouse,legion,legiontechnologies.com,early
-LG AI Research,greenhouse,lgairesearch,lgresearch.com,growth
+Legion Technologies,greenhouse,legion,legion.co,early
+LG AI Research,greenhouse,lgairesearch,lgresearch.ai,growth
 Lightricks,greenhouse,lightricks,lightricks.com,early
-Locus Robotics,greenhouse,locusrobotics,locusrobotics.io,early
+Locus Robotics,greenhouse,locusrobotics,locusrobotics.com,early
 Magic Leap,greenhouse,magicleap,magicleap.com,early
 Manifold Bio,greenhouse,manifoldbio,manifoldbio.com,early
 Marvel Fusion,greenhouse,marvelfusion,marvelfusion.com,early
@@ -1374,7 +1374,7 @@ MetroStar,greenhouse,metrostarsystems,metrostar.com,growth
 Moloco,greenhouse,moloco,moloco.com,growth
 Motional,greenhouse,motional,motional.com,growth
 Motive,greenhouse,motive,motive.com,early
-Muon Space,greenhouse,muonspace,muon.ai,growth
+Muon Space,greenhouse,muonspace,muonspace.com,growth
 Natera,greenhouse,natera,natera.com,late
 Nauto,greenhouse,nauto,nauto.com,early
 Navan,greenhouse,tripactions,navan.com,late
@@ -1382,7 +1382,7 @@ Neo4j,greenhouse,neo4j,neo4j.com,growth
 Netradyne,greenhouse,netradyne,netradyne.com,growth
 Netskope,greenhouse,netskope,netskope.com,late
 Neuralink,greenhouse,neuralink,neuralink.com,growth
-Octave,greenhouse,octave,octave.com,growth
+Octave,greenhouse,octave,findoctave.com,growth
 OKX,greenhouse,okx,okx.com,late
 Omada Health,greenhouse,omadahealth,omadahealth.com,growth
 On Running,greenhouse,onrunning,onrunning.com,late
@@ -1390,31 +1390,31 @@ Ophelia,greenhouse,ophelia,ophelia.com,early
 Optimove,greenhouse,optimove,optimove.com,growth
 Orca Security,greenhouse,orcasecurity,orcasecurity.io,early
 Oscar Health,greenhouse,oscar,oscarhealth.com,late
-Oura,greenhouse,oura,oura.io,late
+Oura,greenhouse,oura,ouraring.com,late
 Pacific Fusion,greenhouse,pacificfusion,pacificfusion.com,growth
 Patch,greenhouse,patch,patch.com,early
 Pendo,greenhouse,pendo,pendo.io,growth
 Pie Insurance,greenhouse,pieinsurance,pieinsurance.com,growth
 PingCAP,greenhouse,pingcap,pingcap.com,early
-Planet Labs,greenhouse,planetlabs,planetlabs.com,growth
+Planet Labs,greenhouse,planetlabs,planet.com,growth
 project44,greenhouse,project44,project44.com,growth
 Proton,greenhouse,proton,proton.ai,growth
 PsiQuantum,greenhouse,psiquantum,psiquantum.com,growth
 Quaise Energy,greenhouse,quaise,quaise.com,early
 QuillBot,greenhouse,quillbot,quillbot.com,early
-Recursion Pharmaceuticals,greenhouse,recursionpharmaceuticals,recursionpharmaceuticals.com,early
+Recursion Pharmaceuticals,greenhouse,recursionpharmaceuticals,recursion.com,early
 Relativity Space,greenhouse,relativity,relativityspace.com,late
 Relex Solutions,greenhouse,relex,relexsolutions.com,growth
 Resilience Cyber Insurance,greenhouse,resilience,resilience.co,early
 Ripple,greenhouse,ripple,ripple.com,late
 Riskified,greenhouse,riskified,riskified.com,growth
-Rocket Lab,greenhouse,rocketlab,rocketlab.ai,late
+Rocket Lab,greenhouse,rocketlab,rocketlabcorp.com,late
 RTB House,greenhouse,rtbhouse,rtbhouse.com,growth
 Rubrik,greenhouse,rubrik,rubrik.com,late
 SalesLoft,greenhouse,salesloft,salesloft.com,growth
-Sayari,greenhouse,sayari,sayari.ai,early
+Sayari,greenhouse,sayari,sayari.com,early
 Scandit,greenhouse,scandit,scandit.com,early
-Shift Technology,greenhouse,shifttechnology,shifttechnology.co,growth
+Shift Technology,greenhouse,shifttechnology,shift-technology.com,growth
 Smartly.io,greenhouse,smartlyio,smartly.io,growth
 SpaceX,greenhouse,spacex,spacex.com,late
 Speechify,greenhouse,speechify,speechify.com,late
@@ -1430,7 +1430,7 @@ Talkspace,greenhouse,talkspace,talkspace.com,early
 Tamara,greenhouse,tamara,tamara.com,growth
 Textio,greenhouse,textio,textio.com,early
 TigerGraph,greenhouse,tigergraph,tigergraph.com,early
-Truecaller,greenhouse,truecaller,truecaller.io,growth
+Truecaller,greenhouse,truecaller,truecaller.com,growth
 Two Chairs,greenhouse,twochairs,twochairs.com,growth
 Typeface,greenhouse,typeface,typeface.ai,early
 Uber Freight,greenhouse,uberfreight,uberfreight.com,growth
@@ -1454,9 +1454,9 @@ Andromeda,ashby,andromeda,andromeda.ai,early
 Ankorstore,ashby,ankorstore,ankorstore.com,early
 Anomalo,ashby,anomalo,anomalo.com,early
 Anyone AI,ashby,anyone-ai,anyoneai.com,late
-Arago,ashby,arago,arago.com,early
+Arago,ashby,arago,arago.inc,early
 Arcade,ashby,arcade,arcade.software,early
-Arena,ashby,arena,arena.build,early
+Arena,ashby,arena,arena.ai,early
 Array Behavioral Care,ashby,array-behavioral-care,arraybc.com,growth
 Articul8,ashby,articul8,articul8.ai,growth
 Ashby,ashby,ashby,ashby.ai,growth
@@ -1465,21 +1465,21 @@ Astra,ashby,astra,astra.com,early
 Astronomer,ashby,astronomer,astronomer.io,growth
 Ataraxis AI,ashby,ataraxis-ai,ataraxis.ai,early
 Babbel,ashby,babbel,babbel.com,early
-Bedrock Robotics,ashby,bedrock-robotics,bedrockrobotics.ai,growth
+Bedrock Robotics,ashby,bedrock-robotics,bedrockrobotics.com,growth
 Blossom Health,ashby,blossom-health,blossomhealth.com,early
 BlueDot,ashby,bluedot,bluedot.com,early
-Brain Co.,ashby,brainco,brainco.ai,growth
+Brain Co.,ashby,brainco,brain.co,growth
 Brandlight,ashby,brandlight,brandlight.ai,early
 ChartHop,ashby,charthop,charthop.com,early
 Checkly,ashby,checkly,checkly.ai,early
 Clark,ashby,clark,clark.com,early
 Clearco,ashby,clearco,clearco.com,early
-Cobot,ashby,cobot,cobot.co,early
+Cobot,ashby,cobot,co.bot,early
 Codat,ashby,codat,codat.io,early
 CodeRabbit,ashby,coderabbit,coderabbit.com,growth
 Coframe,ashby,coframe,coframe.ai,early
 Color Health,ashby,color-health,colorhealth.com,early
-Compa,ashby,compa,compa.com,early
+Compa,ashby,compa,compa.ai,early
 Cube Software,ashby,cubesoftware,cubesoftware.com,early
 DataSnipper,ashby,datasnipper,datasnipper.com,growth
 Deepjudge,ashby,deepjudge,deepjudge.ai,growth
@@ -1490,26 +1490,26 @@ Epidemic Sound,ashby,epidemic-sound,epidemicsound.com,growth
 Equip Health,ashby,equip,equip.ai,growth
 Featherless AI,ashby,featherlessai,featherless.ai,early
 First Principles,ashby,firstprinciples,firstprinciples.ai,early
-FluidStack,ashby,fluidstack,fluidstack.com,late
+FluidStack,ashby,fluidstack,fluidstack.io,late
 Forto,ashby,forto,forto.com,early
 Foursquare,ashby,foursquare,foursquare.com,early
-Freed AI,ashby,freed,freedai.ai,early
+Freed AI,ashby,freed,getfreed.ai,early
 FullStory,ashby,fullstory,fullstory.com,early
-Fundamental,ashby,fundamental,fundamental.ai,growth
+Fundamental,ashby,fundamental,fundamental.tech,growth
 Fyxer AI,ashby,fyxer,fyxer.ai,early
 Genies,ashby,genies,genies.com,early
 Giga ML,ashby,gigaml,giga.ai,growth
-Gradient,ashby,gradient,gradient.ai,early
+Gradient,ashby,gradient,gradient.network,early
 Graphite,ashby,graphite,graphite.dev,early
-GrayMatter Robotics,ashby,graymatter-robotics,graymatterrobotics.com,early
+GrayMatter Robotics,ashby,graymatter-robotics,graymatter-robotics.com,early
 Grow Therapy,ashby,grow-therapy,growtherapy.com,growth
 Gumloop,ashby,gumloop,gumloop.com,early
-Hatch,ashby,hatch,hatch.com,early
-Headway,ashby,headway,headway.com,growth
+Hatch,ashby,hatch,usehatchapp.com,early
+Headway,ashby,headway,headway.co,growth
 Heirloom Carbon,ashby,heirloomcarbon,heirloomcarbon.com,early
 Helion Energy,ashby,helion,helionenergy.com,late
 Helm AI,ashby,helm-ai,helm.ai,early
-Homebase,ashby,homebase,homebase.ai,early
+Homebase,ashby,homebase,joinhomebase.com,early
 Horizon3 AI,ashby,horizon3ai,horizon3.ai,growth
 Humanly,ashby,humanly,humanly.com,early
 Iambic Therapeutics,ashby,iambic-therapeutics,iambic.ai,early
@@ -1517,7 +1517,7 @@ ICEYE,ashby,iceye,iceye.com,late
 Illumio,ashby,illumio,illumio.com,growth
 Incident.io,ashby,incident,incidentio.com,early
 Inferact,ashby,inferact,inferact.ai,early
-Insitro,ashby,insitro,insitro.io,early
+Insitro,ashby,insitro,insitro.com,early
 Interview Kickstart,ashby,interview-kickstart,interviewkickstart.com,early
 Inworld AI,ashby,inworld-ai,inworld.ai,early
 Jane App,ashby,jane,janeapp.com,growth
@@ -1533,20 +1533,20 @@ Metaview,ashby,metaview,metaview.ai,growth
 Moonshot AI,ashby,moonshot-ai,moonshotai.com,early
 Mosaic,ashby,mosaic,mosaic.com,early
 Nango,ashby,nango,nango.com,early
-Neko Health,ashby,neko-health,neko.ai,late
+Neko Health,ashby,neko-health,nekohealth.com,late
 Netic,ashby,netic,netic.ai,growth
 Neural Concept,ashby,neuralconcept,neuralconcept.com,growth
-Nidus Technologies,ashby,nidus-technologies,nidustech.com,early
+Nidus Technologies,ashby,nidus-technologies,nidus.tech,early
 Nomic AI,ashby,nomic,nomic.ai,early
 Nooks,ashby,nooks,nooks.ai,growth
 Norm AI,ashby,norm-ai,norm.ai,early
 Nous Research,ashby,nousresearch,nousresearch.com,early
 Nubank,ashby,nubank,nubank.com.br,late
-Omnea,ashby,omnea,omnea.com,growth
+Omnea,ashby,omnea,omnea.co,growth
 OpenArt,ashby,openart,openart.ai,early
 Opus Clip,ashby,opusclip,opus.pro,early
 Oyster HR,ashby,oyster,oysterhr.com,growth
-Paradox AI,ashby,paradox,paradoxai.co,early
+Paradox AI,ashby,paradox,paradox.ai,early
 Payscale,ashby,payscale,payscale.ai,early
 Playground,ashby,playground,playground.com,early
 Pleo,ashby,pleo,pleo.ai,growth
@@ -1554,10 +1554,10 @@ Prefect,ashby,prefect,prefect.com,early
 Preply,ashby,preply,preply.com,late
 Proxima Fusion,ashby,proxima-fusion,proximafusion.com,growth
 Quora,ashby,quora,quora.com,early
-Raspberry AI,ashby,raspberry,raspberryai.com,early
+Raspberry AI,ashby,raspberry,raspberry.ai,early
 Ravio,ashby,ravio,ravio.ai,early
 Raylu AI,ashby,raylu-ai,raylu.ai,early
-Redpanda Data,ashby,redpanda-data,redpandadata.com,growth
+Redpanda Data,ashby,redpanda-data,redpanda.com,growth
 Reflex Robotics,ashby,reflexrobotics,reflexrobotics.com,early
 Relevance AI,ashby,relevanceai,relevanceai.com,early
 Resend,ashby,resend,resend.com,early
@@ -1577,7 +1577,7 @@ Sorare,ashby,sorare,sorare.com,early
 Spring Health,ashby,spring-health,springhealth.com,early
 Stack AI,ashby,stack-ai,stack-ai.com,growth
 Sweep,ashby,sweep,sweep.com,early
-Temporal Technologies,ashby,temporal,temporaltechnologies.ai,growth
+Temporal Technologies,ashby,temporal,temporal.io,growth
 TensorWave,ashby,tensorwave,tensorwave.com,growth
 Terminal,ashby,terminal,terminal.ai,early
 TestGorilla,ashby,testgorilla,testgorilla.com,early
@@ -1602,7 +1602,7 @@ Zello,ashby,zello,zello.com,early
 360Learning,lever,360learning,360learning.com,growth
 Agicap,lever,agicap,agicap.com,growth
 Aircall,lever,aircall,aircall.io,growth
-Alice & Bob,lever,alice-bob,alicebob.com,growth
+Alice & Bob,lever,alice-bob,alice-bob.com,growth
 Alif Semiconductor,lever,alifsemi,alifsemi.com,growth
 ANYbotics,lever,anybotics,anybotics.com,growth
 Appen,lever,appen,appen.com,growth
@@ -1625,12 +1625,12 @@ Deep Sky,lever,deepsky,deepsky.com,early
 Deputy,lever,deputy,deputy.com,early
 Eko Health,lever,ekohealth,ekohealth.com,early
 Entrata,lever,entrata,entrata.com,early
-Field AI,lever,field-ai,field.ai,late
+Field AI,lever,field-ai,fieldai.com,late
 Findem,lever,findem,findem.ai,early
 Foodsmart,lever,foodsmart,foodsmart.com,early
 Fullscript,lever,fullscript,fullscript.com,growth
-Hive,lever,hive,hive.com,growth
-Humble Robotics,lever,humble-robotics,humblerobotics.com,growth
+Hive,lever,hive,thehive.ai,growth
+Humble Robotics,lever,humble-robotics,humblerobotics.ai,growth
 Included Health,lever,includedhealth,includedhealth.com,late
 ISEE,lever,isee,isee.ai,growth
 Kavak,lever,kavak,kavak.com,growth
@@ -1638,7 +1638,7 @@ Level AI,lever,levelai,thelevel.ai,growth
 LifeStance Health,lever,lifestance,lifestancehealth.com,late
 Loadsmart,lever,loadsmart,loadsmart.com,early
 LogRocket,lever,logrocket,logrocket.com,early
-Lyra Health,lever,lyrahealth,lyrahealth.ai,late
+Lyra Health,lever,lyrahealth,lyrahealth.com,late
 Lyrebird Health,lever,lyrebirdhealth,lyrebirdhealth.com,early
 METR,lever,metr,metr.org,early
 Neon,lever,neon,neon.com,early
@@ -1648,8 +1648,8 @@ Osaro,lever,osaro,osaro.com,early
 Outsight,lever,outsight,outsight.ai,early
 Parallel Domain,lever,paralleldomain,paralleldomain.com,early
 Pryon,lever,pryon,pryon.com,early
-Ranger,lever,ranger,ranger.ai,early
-Ro,lever,ro,ro.com,growth
+Ranger,lever,ranger,ranger.net,early
+Ro,lever,ro,ro.co,growth
 Robust AI,lever,robust-ai,robustai.ai,early
 Shakudo,lever,shakudo,shakudo.com,early
 SonarSource,lever,sonarsource,sonarsource.com,late

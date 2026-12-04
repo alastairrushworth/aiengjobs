@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { probeImage, candidates, manifestUrls, isInertSvg } from "../engine/src/logos.ts";
+import { probeImage, candidates, manifestUrls, isInertSvg, pinLightScheme } from "../engine/src/logos.ts";
 
 /** A minimal but structurally valid PNG header: signature + IHDR dimensions. */
 function png(width: number, height: number, signature?: Buffer): Buffer {
@@ -29,8 +29,19 @@ describe("probeImage", () => {
   // An SVG's proportions decide whether it belongs in a square slot; its
   // viewBox numbers do not, since it renders crisply at any size.
   it("reports an SVG's true proportions rather than a fixed size", () => {
-    const wordmark = Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 283 110">');
+    const wordmark = Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 283 110"></svg>');
     expect(probeImage(wordmark)).toEqual({ ext: "svg", width: 283, height: 110 });
+  });
+
+  // handshake.ai's inline data: URI arrived as `<svg xmlns=&` and was stored.
+  it("rejects SVG markup that was cut off before its closing tag", () => {
+    expect(probeImage(Buffer.from("<svg xmlns=&"))).toBeNull();
+    expect(probeImage(Buffer.from('<svg viewBox="0 0 64 64"><path d="M0 0h64v64H0z"/>'))).toBeNull();
+    expect(probeImage(Buffer.from('<svg viewBox="0 0 64 64"><path d="M0 0"/></svg>\n'))).toEqual({
+      ext: "svg",
+      width: 64,
+      height: 64,
+    });
   });
 });
 
@@ -76,6 +87,25 @@ describe("candidates", () => {
     const uri = "data:image/png;base64,iVBORw0KGgo=";
     const found = candidates(`<link rel="icon" href="${uri}">`, base);
     expect(found).toContain(uri);
+  });
+
+  // handshake.ai's only icon is a percent-encoded SVG whose markup quotes its
+  // own attributes with apostrophes. Closing the href at any quote cut it to
+  // `data:image/svg+xml,%3Csvg xmlns=` and stored a 12-byte broken logo.
+  it("keeps apostrophes inside a double-quoted href", () => {
+    const uri = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3C/svg%3E";
+    expect(candidates(`<link rel="icon" href="${uri}">`, base)).toContain(uri);
+  });
+
+  // Server-rendered markup entity-encodes attribute values: handshake.ai's
+  // inline SVG arrives with its quotes as &#x27;, and query strings carry &amp;.
+  it("decodes character references in attribute values", () => {
+    const html =
+      '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27;%3E%3C/svg%3E">' +
+      '<link rel="apple-touch-icon" href="/icon.png?v=2&amp;s=180">';
+    const found = candidates(html, base);
+    expect(found).toContain("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3C/svg%3E");
+    expect(found).toContain("https://example.com/icon.png?v=2&s=180");
   });
 
   // A Windows tile is a white silhouette meant to sit on browserconfig.xml's
@@ -146,5 +176,24 @@ describe("candidates SSRF guard", () => {
 
   it("still accepts a relative href on the company's own host", () => {
     expect(candidates(link("/favicon.svg"), base)).toContain("https://example.com/favicon.svg");
+  });
+});
+
+// Every logo belongs on a light ground, including where our CSS can't reach
+// (Google's copy, OG cards), so a mark that turns white in dark mode vanishes.
+describe("pinLightScheme", () => {
+  it("switches off dark-scheme rules and pins light-scheme ones on", () => {
+    const svg =
+      "<svg><style>path{fill:#000}@media (prefers-color-scheme: dark){path{fill:#fff}}" +
+      "@media (prefers-color-scheme:light){circle{fill:red}}</style></svg>";
+    const out = pinLightScheme(Buffer.from(svg)).toString("utf8");
+    expect(out).toContain("@media not all{path{fill:#fff}}");
+    expect(out).toContain("@media all{circle{fill:red}}");
+    expect(out).not.toMatch(/prefers-color-scheme/);
+  });
+
+  it("returns an SVG without scheme rules untouched", () => {
+    const buf = Buffer.from('<svg viewBox="0 0 8 8"><path d="M0 0"/></svg>');
+    expect(pinLightScheme(buf)).toBe(buf);
   });
 });

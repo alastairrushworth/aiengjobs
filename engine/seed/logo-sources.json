@@ -1,0 +1,182 @@
+{
+  "6sense": {
+    "url": "https://cdn.prod.website-files.com/6a577d45c0aeae616ecfd07e/6ac5ee8fbecbdb5f277fb8e1_light-512.jpg",
+    "why": "6sense.com answers HTTP clients with a Cloudflare challenge; this is the 512px icon its homepage declares, on its Webflow CDN"
+  },
+  "alice-bob": {
+    "url": "https://github.com/Alice-Bob-SW.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org Alice-Bob-SW, whose profile links its own domain"
+  },
+  "anybotics": {
+    "url": "https://github.com/ANYbotics.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org ANYbotics, whose profile links its own domain"
+  },
+  "anyone-ai": {
+    "url": "https://framerusercontent.com/images/BM72KVEcslxihbZEMdKCFpxFBPk.png",
+    "why": "apple-touch-icon anyoneai.com declares, but only in markup rendered by JavaScript"
+  },
+  "aurelian": {
+    "url": "https://www.aurelian.com/favicon_dark.png",
+    "why": "the icon aurelian.com declares first is a white mark for dark tabs and vanishes on the light plate; this is its dark variant"
+  },
+  "bloomreach": {
+    "url": "https://github.com/bloomreach.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org bloomreach, whose profile links its own domain"
+  },
+  "chime": {
+    "url": "https://github.com/chime.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org chime, whose profile links its own domain"
+  },
+  "crewai": {
+    "url": "https://github.com/crewAIInc.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org crewAIInc, whose profile links its own domain"
+  },
+  "deepnote": {
+    "url": "https://github.com/deepnote.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org deepnote, whose profile links its own domain"
+  },
+  "doordashusa": {
+    "url": "https://github.com/doordash.png?size=256",
+    "why": "doordash.com serves no bytes to an HTTP client; avatar of the company GitHub org doordash, whose profile links its own domain"
+  },
+  "dropbox": {
+    "url": "https://github.com/dropbox.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org dropbox, whose profile links its own domain"
+  },
+  "dyna-robotics": {
+    "url": "https://www.dyna.co/icon.svg?icon.00ulx7l67m-h9.svg",
+    "why": "the apple-touch-icon dyna.co declares is a white wordmark; this SVG is dark once pinLightScheme switches off its dark-mode rule"
+  },
+  "elicit": {
+    "url": "https://github.com/elicit.png?size=256",
+    "why": "elicit.com icon is a pale mark that disappears on the light plate; avatar of the company GitHub org elicit, whose profile links its own domain"
+  },
+  "epicgames": {
+    "url": "https://github.com/EpicGames.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org EpicGames, whose profile links its own domain"
+  },
+  "fiserv-wd5-ext": {
+    "url": "https://github.com/Fiserv.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org Fiserv, whose profile links its own domain"
+  },
+  "fluidstack": {
+    "url": "https://github.com/fluidstackio.png?size=256",
+    "why": "fluidstack.io sits behind a Vercel bot checkpoint; avatar of the company GitHub org fluidstackio, whose profile links its own domain"
+  },
+  "fundamental": {
+    "url": "https://framerusercontent.com/images/h9jslM5oBjHffZdEcqhkG1mjmM.png",
+    "why": "icon fundamental.tech declares, but only in markup rendered by JavaScript"
+  },
+  "generatebiomedicines": {
+    "url": "https://github.com/generatebio.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org generatebio, whose profile links its own domain"
+  },
+  "godaddy": {
+    "url": "https://github.com/godaddy.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org godaddy, whose profile links its own domain"
+  },
+  "grafanalabs": {
+    "url": "https://github.com/grafana.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org grafana, whose profile links its own domain"
+  },
+  "headway": {
+    "url": "https://github.com/headway.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org headway, whose profile links its own domain"
+  },
+  "hellofresh": {
+    "url": "https://github.com/hellofresh.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org hellofresh, whose profile links its own domain"
+  },
+  "helsing": {
+    "url": "https://github.com/helsing-ai.png?size=256",
+    "why": "helsing.ai sits behind a Vercel bot checkpoint; avatar of the company GitHub org helsing-ai, whose profile links its own domain"
+  },
+  "horizon3ai": {
+    "url": "https://github.com/horizon3ai.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org horizon3ai, whose profile links its own domain"
+  },
+  "hud": {
+    "url": "https://github.com/hud-evals.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org hud-evals, whose profile links its own domain"
+  },
+  "insitro": {
+    "url": "https://github.com/insitro.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org insitro, whose profile links its own domain"
+  },
+  "interview-kickstart": {
+    "url": "https://github.com/InterviewKickstart.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org InterviewKickstart, whose profile links its own domain"
+  },
+  "karya": {
+    "url": "https://github.com/karya-inc.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org karya-inc, whose profile links its own domain"
+  },
+  "legionhealth": {
+    "url": "https://github.com/legionhealth.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org legionhealth, whose profile links its own domain"
+  },
+  "luminance-1": {
+    "url": "https://framerusercontent.com/images/9fT6dowO2rkILcSjTekHEZN65zM.png",
+    "why": "apple-touch-icon luminance.com declares, but only in markup rendered by JavaScript"
+  },
+  "midjourney": {
+    "url": "https://github.com/midjourney.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org midjourney, whose profile links its own domain"
+  },
+  "octave": {
+    "url": "https://github.com/findOctave.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org findOctave, whose profile links its own domain"
+  },
+  "onyx": {
+    "url": "https://github.com/onyx-dot-app.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org onyx-dot-app, whose profile links its own domain"
+  },
+  "peopleplus-wd3-scb-careers": {
+    "url": "https://github.com/standard-chartered.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org standard-chartered, whose profile links its own domain"
+  },
+  "periodic-labs": {
+    "url": "https://framerusercontent.com/images/YQP9pmvqJp9zbLVAiY4KdsHfIs.png",
+    "why": "icon periodic.com declares, but only in markup rendered by JavaScript"
+  },
+  "quberesearchandtechnologies": {
+    "url": "https://github.com/qube-rt.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org qube-rt, whose profile links its own domain"
+  },
+  "ripple": {
+    "url": "https://github.com/ripple.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org ripple, whose profile links its own domain"
+  },
+  "riskified": {
+    "url": "https://github.com/Riskified.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org Riskified, whose profile links its own domain"
+  },
+  "uipath": {
+    "url": "https://github.com/UiPath.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org UiPath, whose profile links its own domain"
+  },
+  "v7labs-com": {
+    "url": "https://github.com/v7labs.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org v7labs, whose profile links its own domain"
+  },
+  "verisign": {
+    "url": "https://github.com/verisign.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org verisign, whose profile links its own domain"
+  },
+  "whoop": {
+    "url": "https://github.com/WhoopInc.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org WhoopInc, whose profile links its own domain"
+  },
+  "workato": {
+    "url": "https://github.com/workato.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org workato, whose profile links its own domain"
+  },
+  "zetaglobal": {
+    "url": "https://github.com/zetaglobal.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org zetaglobal, whose profile links its own domain"
+  },
+  "zocdoc": {
+    "url": "https://github.com/Zocdoc.png?size=256",
+    "why": "site blocks HTTP clients; avatar of the company GitHub org Zocdoc, whose profile links its own domain"
+  }
+}
