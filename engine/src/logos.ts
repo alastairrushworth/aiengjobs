@@ -71,9 +71,13 @@ const PAGE_HEADERS = {
   Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
   "Accept-Language": "en-US,en;q=0.9",
 };
+// Not a browser's Accept, deliberately: CDNs that negotiate format hand AVIF to
+// anyone who lists it, and probeImage() can't read AVIF. Framer does exactly
+// this for a URL ending .png, which silently failed every Framer-hosted icon
+// (luminance.com, traba.work, periodic.com, …). Asking for PNG first gets PNG.
 const IMAGE_HEADERS = {
   "User-Agent": LOGO_UA,
-  Accept: "image/avif,image/webp,image/svg+xml,image/*,*/*;q=0.8",
+  Accept: "image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5",
   "Accept-Language": "en-US,en;q=0.9",
 };
 // What we're willing to *download*. Held well above MAX_BYTES because shrinking
@@ -189,6 +193,12 @@ export function probeImage(buf: Buffer): Probe | null {
     // anything with active content rather than try to clean it — a company
     // whose icon is refused just falls back to its initials.
     if (!isInertSvg(buf.toString("utf8"))) return null;
+    // A raster file carries its own length; markup doesn't, so a cut-off SVG
+    // still opens with a perfectly good <svg> tag. handshake.ai declares its
+    // icon as an inline data: URI, and what reached us was the 12 bytes
+    // `<svg xmlns=&` — no viewBox, so it read as "scalable and fine" below and
+    // was stored as a logo that renders as a broken image.
+    if (!/<\/svg\s*>$/i.test(buf.toString("utf8").trimEnd())) return null;
     const markup = buf.subarray(0, 2000).toString("utf8");
     if (/<svg[\s>]/i.test(markup)) {
       const vb = /viewBox\s*=\s*["']\s*[-\d.]+[,\s]+[-\d.]+[,\s]+([\d.]+)[,\s]+([\d.]+)/i.exec(markup);
@@ -212,9 +222,30 @@ export function probeImage(buf: Buffer): Probe | null {
  * only declared icon.
  */
 function attr(tag: string, name: string): string | undefined {
-  const quoted = new RegExp(`\\b${name}\\s*=\\s*["']([^"']*)["']`, "i").exec(tag);
-  if (quoted) return quoted[1];
-  return new RegExp(`\\b${name}\\s*=\\s*([^\\s"'>]+)`, "i").exec(tag)?.[1];
+  // Closed by the quote that opened it, not by either kind, and then
+  // entity-decoded as a browser would. handshake.ai's only icon is an inline
+  // SVG whose own quotes arrive as &#x27; — `href="data:image/svg+xml,%3Csvg
+  // xmlns=&#x27;http://…&#x27;…"` — and reading it raw stored markup no
+  // renderer can parse. The same decoding turns `?v=2&amp;s=180` back into the
+  // query string the site meant.
+  const quoted = new RegExp(`\\b${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`, "i").exec(tag);
+  const raw = quoted
+    ? (quoted[1] ?? quoted[2])
+    : new RegExp(`\\b${name}\\s*=\\s*([^\\s"'>]+)`, "i").exec(tag)?.[1];
+  return raw === undefined ? undefined : decodeEntities(raw);
+}
+
+const NAMED_ENTITIES: Record<string, string> = { amp: "&", quot: '"', apos: "'", lt: "<", gt: ">" };
+
+/** Decode the character references that turn up in attribute values. */
+function decodeEntities(value: string): string {
+  return value.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (whole, ref: string) => {
+    if (ref[0] === "#") {
+      const code = ref[1] === "x" || ref[1] === "X" ? parseInt(ref.slice(2), 16) : parseInt(ref.slice(1), 10);
+      return code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : whole;
+    }
+    return NAMED_ENTITIES[ref.toLowerCase()] ?? whole;
+  });
 }
 
 /** Where a page's web app manifest might live: declared first, then the usual names. */
@@ -392,10 +423,11 @@ export function candidates(html: string, base: URL): string[] {
 
 /** Decode a `data:image/…;base64,…` icon declared inline in the markup. */
 function decodeDataUri(url: string): Buffer | null {
-  const m = /^data:image\/[a-z.+-]+;base64,([\s\S]+)$/i.exec(url.trim());
+  const m = /^data:image\/([a-z.+-]+)((?:;[a-z-]+=[^;,]*)*)(;base64)?,([\s\S]+)$/i.exec(url.trim());
   if (!m) return null;
   try {
-    const buf = Buffer.from(m[1], "base64");
+    // Base64 for rasters; SVG is just as often inlined as percent-encoded text.
+    const buf = m[3] ? Buffer.from(m[4], "base64") : Buffer.from(decodeURIComponent(m[4]), "utf8");
     return buf.length > 0 && buf.length <= MAX_FETCH_BYTES ? buf : null;
   } catch {
     return null;
@@ -407,6 +439,8 @@ async function tryFetchImage(url: string): Promise<{ buf: Buffer; probe: Probe }
   const inline = decodeDataUri(url);
   if (inline) {
     buf = inline;
+  } else if (/^data:/i.test(url.trim())) {
+    return null; // an inline image we couldn't decode — never hand it to fetch
   } else {
     let res: Response;
     try {
@@ -457,11 +491,31 @@ async function tryFetchImage(url: string): Promise<{ buf: Buffer; probe: Probe }
  * moves onto the runner, add an ImageMagick/`vips` branch here rather than
  * letting it silently no-op.
  */
+/**
+ * Pin an SVG to the colours it uses in light mode.
+ *
+ * Plenty of SVG favicons carry `@media (prefers-color-scheme: dark)` so the
+ * mark turns white against a dark browser tab. Every logo here belongs on a
+ * light ground. On our own pages .company-logo's `color-scheme: light` already
+ * covers that in Chromium, but the file travels further than our CSS does: it
+ * is the hiringOrganization.logo Google fetches, it gets drawn into OG cards,
+ * and not every browser applies an <img>'s color-scheme to the SVG inside it.
+ * Fixing the file fixes all of them. Dark-scheme blocks are switched off
+ * (`@media not all`) and light-scheme blocks always on (`@media all`).
+ */
+export function pinLightScheme(buf: Buffer): Buffer {
+  const svg = buf.toString("utf8");
+  const pinned = svg
+    .replace(/@media\s*\(\s*prefers-color-scheme\s*:\s*dark\s*\)/gi, "@media not all")
+    .replace(/@media\s*\(\s*prefers-color-scheme\s*:\s*light\s*\)/gi, "@media all");
+  return pinned === svg ? buf : Buffer.from(pinned, "utf8");
+}
+
 const MAX_LOGO_PX = 256;
 const NORMALIZE_OVER_BYTES = 60_000;
 
 function normalize(buf: Buffer, probe: Probe): { buf: Buffer; probe: Probe } {
-  if (probe.ext === "svg") return { buf, probe }; // vector: already small, scales
+  if (probe.ext === "svg") return { buf: pinLightScheme(buf), probe }; // vector: already small, scales
   const oversized = probe.width > MAX_LOGO_PX || buf.length > NORMALIZE_OVER_BYTES;
   if (probe.ext === "png" && !oversized) return { buf, probe };
 
@@ -503,6 +557,34 @@ export interface LogoResult {
   height?: number;
 }
 
+/**
+ * Hand-picked logo URLs, keyed by company slug: engine/seed/logo-sources.json.
+ *
+ * For the companies the homepage search can't serve well, and only those:
+ *  - the site answers an HTTP client with a bot challenge and no bytes at all
+ *    (doordash.com, epicgames.com);
+ *  - the site's only square icon is a white mark drawn for a dark browser tab,
+ *    which vanishes on the light plate behind every logo here;
+ *  - the declared icon is a 16px tab favicon and nothing larger exists on the
+ *    site's own host.
+ *
+ * Prefer, in order: an icon on the company's own domain or CDN, then the
+ * avatar of the company's own GitHub organisation
+ * (`https://github.com/<org>.png?size=256`), which is square, chosen by the
+ * company, and served without a challenge. Never a third-party logo service
+ * or an icon pack — see the header for why. Each entry carries a `why` so the
+ * next person can tell whether it is still needed.
+ */
+const LOGO_SOURCES = join(REPO, "engine", "seed", "logo-sources.json");
+
+function logoSources(): Record<string, { url: string; why: string }> {
+  try {
+    return JSON.parse(readFileSync(LOGO_SOURCES, "utf8"));
+  } catch {
+    return {};
+  }
+}
+
 function existingManifest(): Record<string, { file: string; w: number; h: number }> {
   try {
     return JSON.parse(readFileSync(MANIFEST, "utf8"));
@@ -517,8 +599,9 @@ export async function fetchLogos(opts: { force?: boolean } = {}): Promise<void> 
   const live = new Set(
     snapshot.jobs.filter((j) => !j.isClosed && !j.isDelisted).map((j) => j.companySlug),
   );
+  const sources = logoSources();
   const companies = snapshot.companies
-    .filter((c) => c.domain && live.has(c.slug))
+    .filter((c) => (c.domain || sources[c.slug]) && live.has(c.slug))
     .sort((a, b) => a.slug.localeCompare(b.slug));
 
   mkdirSync(OUT_DIR, { recursive: true });
@@ -535,9 +618,55 @@ export async function fetchLogos(opts: { force?: boolean } = {}): Promise<void> 
 
   const results = await mapPool(companies, CONCURRENCY, async (company): Promise<LogoResult> => {
     const slug = company.slug;
-    if (existing.has(slug) && !opts.force) {
+    // Write-once, except that a logo-sources.json entry is always re-applied:
+    // adding one is how a bad stored logo gets replaced, and it shouldn't need
+    // a --force that refetches every other company too.
+    const picked = sources[slug];
+    if (existing.has(slug) && !opts.force && !picked) {
       return { slug, status: "skipped", detail: "already stored" };
     }
+    const store = async (url: string): Promise<LogoResult | null> => {
+      const raw = await tryFetchImage(url);
+      if (!raw) return null;
+      const got = { ...raw, ...normalize(raw.buf, raw.probe) };
+      // The storage limit lands here, not on the download: normalize() has now
+      // had its chance to shrink an oversized source. Anything still over it
+      // couldn't be reduced — no image tool on this host, or already minimal —
+      // so try the next candidate rather than serve a quarter-megabyte favicon.
+      if (got.buf.length > MAX_BYTES) return null;
+      // Replace any previous extension for this slug so we never leave two.
+      const prev = existing.get(slug);
+      if (prev && prev !== `${slug}.${got.probe.ext}`) {
+        rmSync(join(OUT_DIR, prev), { force: true });
+      }
+      writeFileSync(join(OUT_DIR, `${slug}.${got.probe.ext}`), got.buf);
+      return {
+        slug,
+        status: "written",
+        detail: `${got.probe.width}x${got.probe.height} ${got.probe.ext} ${Math.round(got.buf.length / 1024)}KB`,
+        file: `${slug}.${got.probe.ext}`,
+        width: got.probe.width,
+        height: got.probe.height,
+      };
+    };
+
+    // A hand-picked source wins over anything the homepage declares; see
+    // LOGO_SOURCES. It still goes through the same checks as a scraped icon. If
+    // it fails them, a logo already on disk is kept rather than replaced by
+    // whatever the homepage search turns up, since the entry exists because
+    // that search does badly for this company.
+    if (picked) {
+      const done = await store(picked.url);
+      if (done) return { ...done, detail: `${done.detail} (logo-sources.json)` };
+      console.warn(`  logo-sources.json: ${slug} — ${picked.url} gave no usable image`);
+      if (existing.has(slug) && !opts.force) {
+        return { slug, status: "skipped", detail: "already stored; logo-sources.json entry failed" };
+      }
+    }
+    if (!company.domain) {
+      return { slug, status: "failed", detail: "no domain and no usable logo-sources.json entry" };
+    }
+
     const base = new URL(`https://${company.domain}/`);
     let html = "";
     try {
@@ -571,31 +700,6 @@ export async function fetchLogos(opts: { force?: boolean } = {}): Promise<void> 
     } catch {
       /* homepage unreachable — the conventional paths may still work */
     }
-
-    const store = async (url: string): Promise<LogoResult | null> => {
-      const raw = await tryFetchImage(url);
-      if (!raw) return null;
-      const got = { ...raw, ...normalize(raw.buf, raw.probe) };
-      // The storage limit lands here, not on the download: normalize() has now
-      // had its chance to shrink an oversized source. Anything still over it
-      // couldn't be reduced — no image tool on this host, or already minimal —
-      // so try the next candidate rather than serve a quarter-megabyte favicon.
-      if (got.buf.length > MAX_BYTES) return null;
-      // Replace any previous extension for this slug so we never leave two.
-      const prev = existing.get(slug);
-      if (prev && prev !== `${slug}.${got.probe.ext}`) {
-        rmSync(join(OUT_DIR, prev), { force: true });
-      }
-      writeFileSync(join(OUT_DIR, `${slug}.${got.probe.ext}`), got.buf);
-      return {
-        slug,
-        status: "written",
-        detail: `${got.probe.width}x${got.probe.height} ${got.probe.ext} ${Math.round(got.buf.length / 1024)}KB`,
-        file: `${slug}.${got.probe.ext}`,
-        width: got.probe.width,
-        height: got.probe.height,
-      };
-    };
 
     for (const url of candidates(html, base)) {
       const done = await store(url);

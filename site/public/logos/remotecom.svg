@@ -6,7 +6,7 @@
       display: none;
     }
 
-    @media (prefers-color-scheme: dark) {
+    @media not all {
       #light-icon {
         display: none;
       }

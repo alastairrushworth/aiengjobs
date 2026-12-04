@@ -4,15 +4,40 @@
   "w": 180,
   "h": 180
  },
+ "42dot": {
+  "file": "42dot.png",
+  "w": 256,
+  "h": 256
+ },
+ "6sense": {
+  "file": "6sense.png",
+  "w": 256,
+  "h": 256
+ },
+ "9fin": {
+  "file": "9fin.png",
+  "w": 180,
+  "h": 180
+ },
  "abacum": {
   "file": "abacum.png",
   "w": 400,
   "h": 400
  },
+ "abnormalsecurity": {
+  "file": "abnormalsecurity.png",
+  "w": 152,
+  "h": 152
+ },
  "abridge": {
   "file": "abridge.png",
   "w": 256,
   "h": 256
+ },
+ "absci": {
+  "file": "absci.png",
+  "w": 180,
+  "h": 180
  },
  "abundant": {
   "file": "abundant.png",
@@ -94,6 +119,11 @@
   "w": 180,
   "h": 180
  },
+ "alice-bob": {
+  "file": "alice-bob.png",
+  "w": 256,
+  "h": 256
+ },
  "alloy": {
   "file": "alloy.png",
   "w": 180,
@@ -129,6 +159,11 @@
   "w": 192,
   "h": 192
  },
+ "andromeda": {
+  "file": "andromeda.png",
+  "w": 48,
+  "h": 48
+ },
  "andurilindustries": {
   "file": "andurilindustries.png",
   "w": 180,
@@ -154,6 +189,16 @@
   "w": 256,
   "h": 256
  },
+ "anybotics": {
+  "file": "anybotics.png",
+  "w": 256,
+  "h": 256
+ },
+ "anyone-ai": {
+  "file": "anyone-ai.png",
+  "w": 256,
+  "h": 256
+ },
  "anyscale": {
   "file": "anyscale.png",
   "w": 56,
@@ -161,6 +206,11 @@
  },
  "apify": {
   "file": "apify.png",
+  "w": 180,
+  "h": 180
+ },
+ "apolloresearch": {
+  "file": "apolloresearch.png",
   "w": 180,
   "h": 180
  },
@@ -179,6 +229,31 @@
   "w": 256,
   "h": 256
  },
+ "arago": {
+  "file": "arago.png",
+  "w": 180,
+  "h": 180
+ },
+ "arcadeai": {
+  "file": "arcadeai.png",
+  "w": 180,
+  "h": 180
+ },
+ "arcinstitute": {
+  "file": "arcinstitute.png",
+  "w": 512,
+  "h": 512
+ },
+ "arena": {
+  "file": "arena.png",
+  "w": 180,
+  "h": 180
+ },
+ "argmax": {
+  "file": "argmax.png",
+  "w": 256,
+  "h": 256
+ },
  "arini": {
   "file": "arini.png",
   "w": 256,
@@ -189,20 +264,40 @@
   "w": 48,
   "h": 48
  },
+ "armada": {
+  "file": "armada.png",
+  "w": 180,
+  "h": 180
+ },
  "artefact": {
   "file": "artefact.png",
   "w": 180,
   "h": 180
+ },
+ "artera": {
+  "file": "artera.png",
+  "w": 256,
+  "h": 256
  },
  "arthur-ai": {
   "file": "arthur-ai.svg",
   "w": 512,
   "h": 512
  },
+ "articul8": {
+  "file": "articul8.png",
+  "w": 64,
+  "h": 64
+ },
  "artisan": {
   "file": "artisan.png",
   "w": 256,
   "h": 256
+ },
+ "artosai": {
+  "file": "artosai.png",
+  "w": 128,
+  "h": 128
  },
  "arxroboticsgmbh": {
   "file": "arxroboticsgmbh.png",
@@ -214,6 +309,11 @@
   "w": 48,
   "h": 48
  },
+ "asos": {
+  "file": "asos.png",
+  "w": 180,
+  "h": 180
+ },
  "assembledhq": {
   "file": "assembledhq.png",
   "w": 256,
@@ -224,20 +324,50 @@
   "w": 64,
   "h": 64
  },
+ "asteralabs": {
+  "file": "asteralabs.png",
+  "w": 180,
+  "h": 180
+ },
  "astrazeneca-wd3-careers": {
   "file": "astrazeneca-wd3-careers.png",
   "w": 152,
   "h": 152
+ },
+ "astronomer": {
+  "file": "astronomer.svg",
+  "w": 512,
+  "h": 512
+ },
+ "ataraxis-ai": {
+  "file": "ataraxis-ai.png",
+  "w": 256,
+  "h": 256
  },
  "att-wd1-attgeneral": {
   "file": "att-wd1-attgeneral.png",
   "w": 48,
   "h": 48
  },
+ "attentive": {
+  "file": "attentive.png",
+  "w": 180,
+  "h": 180
+ },
  "auctor": {
   "file": "auctor.png",
   "w": 256,
   "h": 256
+ },
+ "aurelian": {
+  "file": "aurelian.png",
+  "w": 200,
+  "h": 173
+ },
+ "aurora-operations-inc": {
+  "file": "aurora-operations-inc.png",
+  "w": 180,
+  "h": 180
  },
  "aurorainnovation": {
   "file": "aurorainnovation.png",
@@ -254,8 +384,18 @@
   "w": 256,
   "h": 256
  },
+ "automata": {
+  "file": "automata.png",
+  "w": 256,
+  "h": 256
+ },
  "avallon": {
   "file": "avallon.png",
+  "w": 180,
+  "h": 180
+ },
+ "aveni": {
+  "file": "aveni.png",
   "w": 180,
   "h": 180
  },
@@ -279,6 +419,36 @@
   "w": 207,
   "h": 207
  },
+ "axiom": {
+  "file": "axiom.png",
+  "w": 48,
+  "h": 48
+ },
+ "axiomaticai": {
+  "file": "axiomaticai.svg",
+  "w": 165,
+  "h": 181
+ },
+ "axle": {
+  "file": "axle.png",
+  "w": 256,
+  "h": 256
+ },
+ "babbel": {
+  "file": "babbel.png",
+  "w": 180,
+  "h": 180
+ },
+ "backmarket": {
+  "file": "backmarket.png",
+  "w": 180,
+  "h": 180
+ },
+ "baidu": {
+  "file": "baidu.png",
+  "w": 64,
+  "h": 64
+ },
  "barclays-wd3-external-career-site-barclays": {
   "file": "barclays-wd3-external-career-site-barclays.png",
   "w": 180,
@@ -289,10 +459,35 @@
   "w": 180,
   "h": 180
  },
+ "basecamp-research": {
+  "file": "basecamp-research.png",
+  "w": 180,
+  "h": 180
+ },
  "baseten": {
   "file": "baseten.png",
   "w": 48,
   "h": 48
+ },
+ "beaconai": {
+  "file": "beaconai.png",
+  "w": 80,
+  "h": 82
+ },
+ "beamery": {
+  "file": "beamery.png",
+  "w": 180,
+  "h": 180
+ },
+ "bedrock-robotics": {
+  "file": "bedrock-robotics.svg",
+  "w": 500,
+  "h": 500
+ },
+ "behavox": {
+  "file": "behavox.png",
+  "w": 180,
+  "h": 180
  },
  "benchling": {
   "file": "benchling.png",
@@ -309,6 +504,11 @@
   "w": 64,
   "h": 64
  },
+ "billcom": {
+  "file": "billcom.png",
+  "w": 256,
+  "h": 256
+ },
  "blackforestlabs": {
   "file": "blackforestlabs.png",
   "w": 180,
@@ -324,13 +524,58 @@
   "w": 256,
   "h": 256
  },
+ "blee": {
+  "file": "blee.png",
+  "w": 256,
+  "h": 256
+ },
+ "blissway": {
+  "file": "blissway.png",
+  "w": 256,
+  "h": 256
+ },
  "block": {
   "file": "block.png",
   "w": 159,
   "h": 160
  },
+ "bloomreach": {
+  "file": "bloomreach.png",
+  "w": 140,
+  "h": 140
+ },
+ "blossom-health": {
+  "file": "blossom-health.png",
+  "w": 136,
+  "h": 92
+ },
+ "bolna": {
+  "file": "bolna.png",
+  "w": 180,
+  "h": 180
+ },
  "boxinc": {
   "file": "boxinc.png",
+  "w": 180,
+  "h": 180
+ },
+ "brainbaselabs": {
+  "file": "brainbaselabs.svg",
+  "w": 183,
+  "h": 183
+ },
+ "brainco": {
+  "file": "brainco.png",
+  "w": 180,
+  "h": 180
+ },
+ "braintrust": {
+  "file": "braintrust.png",
+  "w": 180,
+  "h": 180
+ },
+ "brandlight": {
+  "file": "brandlight.png",
   "w": 180,
   "h": 180
  },
@@ -349,6 +594,11 @@
   "w": 48,
   "h": 48
  },
+ "brightmachines": {
+  "file": "brightmachines.png",
+  "w": 256,
+  "h": 256
+ },
  "brinc": {
   "file": "brinc.png",
   "w": 76,
@@ -358,6 +608,11 @@
   "file": "broadridge-wd5-careers.png",
   "w": 48,
   "h": 48
+ },
+ "broccoli": {
+  "file": "broccoli.png",
+  "w": 256,
+  "h": 256
  },
  "browserbase": {
   "file": "browserbase.svg",
@@ -369,10 +624,20 @@
   "w": 512,
   "h": 512
  },
+ "c3iot": {
+  "file": "c3iot.png",
+  "w": 180,
+  "h": 180
+ },
  "calendly": {
   "file": "calendly.png",
   "w": 48,
   "h": 48
+ },
+ "cambio": {
+  "file": "cambio.png",
+  "w": 256,
+  "h": 256
  },
  "campfire": {
   "file": "campfire.png",
@@ -381,6 +646,21 @@
  },
  "capitalone-wd12-capital-one": {
   "file": "capitalone-wd12-capital-one.png",
+  "w": 180,
+  "h": 180
+ },
+ "capitalontap": {
+  "file": "capitalontap.png",
+  "w": 180,
+  "h": 180
+ },
+ "captivateiq": {
+  "file": "captivateiq.png",
+  "w": 256,
+  "h": 256
+ },
+ "capy": {
+  "file": "capy.png",
   "w": 180,
   "h": 180
  },
@@ -401,6 +681,11 @@
  },
  "cartesia": {
   "file": "cartesia.png",
+  "w": 180,
+  "h": 180
+ },
+ "causalens": {
+  "file": "causalens.png",
   "w": 180,
   "h": 180
  },
@@ -429,8 +714,18 @@
   "w": 210,
   "h": 210
  },
+ "chainguard": {
+  "file": "chainguard.png",
+  "w": 256,
+  "h": 256
+ },
  "chalk": {
   "file": "chalk.png",
+  "w": 256,
+  "h": 256
+ },
+ "chaosindustries": {
+  "file": "chaosindustries.png",
   "w": 256,
   "h": 256
  },
@@ -439,8 +734,43 @@
   "w": 512,
   "h": 512
  },
+ "charliehealth": {
+  "file": "charliehealth.png",
+  "w": 48,
+  "h": 48
+ },
+ "checkly": {
+  "file": "checkly.svg",
+  "w": 24,
+  "h": 24
+ },
+ "checkout-com": {
+  "file": "checkout-com.png",
+  "w": 256,
+  "h": 256
+ },
  "checkr": {
   "file": "checkr.png",
+  "w": 180,
+  "h": 180
+ },
+ "chime": {
+  "file": "chime.png",
+  "w": 256,
+  "h": 256
+ },
+ "ciandt": {
+  "file": "ciandt.png",
+  "w": 180,
+  "h": 180
+ },
+ "cinder": {
+  "file": "cinder.svg",
+  "w": 32,
+  "h": 32
+ },
+ "circleci": {
+  "file": "circleci.png",
   "w": 180,
   "h": 180
  },
@@ -464,10 +794,20 @@
   "w": 256,
   "h": 256
  },
+ "claylabs": {
+  "file": "claylabs.png",
+  "w": 180,
+  "h": 180
+ },
  "cleerlyhealth": {
   "file": "cleerlyhealth.png",
   "w": 48,
   "h": 48
+ },
+ "clickhouse": {
+  "file": "clickhouse.png",
+  "w": 180,
+  "h": 180
  },
  "clickup": {
   "file": "clickup.png",
@@ -489,10 +829,50 @@
   "w": 99,
   "h": 96
  },
+ "cloverhealth": {
+  "file": "cloverhealth.png",
+  "w": 180,
+  "h": 180
+ },
  "cmegroup-wd1-cme-careers": {
   "file": "cmegroup-wd1-cme-careers.png",
   "w": 48,
   "h": 48
+ },
+ "cobot": {
+  "file": "cobot.png",
+  "w": 180,
+  "h": 180
+ },
+ "codat": {
+  "file": "codat.png",
+  "w": 300,
+  "h": 300
+ },
+ "coderabbit": {
+  "file": "coderabbit.png",
+  "w": 180,
+  "h": 180
+ },
+ "codes-health": {
+  "file": "codes-health.png",
+  "w": 180,
+  "h": 180
+ },
+ "coframe": {
+  "file": "coframe.png",
+  "w": 180,
+  "h": 180
+ },
+ "cognism": {
+  "file": "cognism.png",
+  "w": 192,
+  "h": 192
+ },
+ "cognite": {
+  "file": "cognite.png",
+  "w": 256,
+  "h": 256
  },
  "cognition": {
   "file": "cognition.png",
@@ -519,6 +899,21 @@
   "w": 256,
   "h": 256
  },
+ "collate": {
+  "file": "collate.png",
+  "w": 180,
+  "h": 180
+ },
+ "color-health": {
+  "file": "color-health.svg",
+  "w": 48,
+  "h": 48
+ },
+ "comand-ai": {
+  "file": "comand-ai.svg",
+  "w": 64,
+  "h": 64
+ },
  "comcast-wd5-comcast-careers": {
   "file": "comcast-wd5-comcast-careers.svg",
   "w": 700,
@@ -526,6 +921,11 @@
  },
  "comena": {
   "file": "comena.png",
+  "w": 180,
+  "h": 180
+ },
+ "comet": {
+  "file": "comet.png",
   "w": 180,
   "h": 180
  },
@@ -538,6 +938,21 @@
   "file": "commure.png",
   "w": 256,
   "h": 256
+ },
+ "compa": {
+  "file": "compa.png",
+  "w": 256,
+  "h": 256
+ },
+ "composio": {
+  "file": "composio.png",
+  "w": 180,
+  "h": 180
+ },
+ "concourse": {
+  "file": "concourse.png",
+  "w": 180,
+  "h": 180
  },
  "confido": {
   "file": "confido.png",
@@ -554,13 +969,33 @@
   "w": 180,
   "h": 180
  },
+ "conveo": {
+  "file": "conveo.png",
+  "w": 160,
+  "h": 164
+ },
  "coreweave": {
   "file": "coreweave.png",
   "w": 256,
   "h": 256
  },
+ "corti": {
+  "file": "corti.png",
+  "w": 256,
+  "h": 256
+ },
+ "cosine": {
+  "file": "cosine.png",
+  "w": 180,
+  "h": 180
+ },
  "coupa": {
   "file": "coupa.png",
+  "w": 180,
+  "h": 180
+ },
+ "coursera": {
+  "file": "coursera.png",
   "w": 180,
   "h": 180
  },
@@ -573,6 +1008,16 @@
   "file": "cresta.png",
   "w": 256,
   "h": 256
+ },
+ "crewai": {
+  "file": "crewai.png",
+  "w": 256,
+  "h": 256
+ },
+ "cribl": {
+  "file": "cribl.png",
+  "w": 150,
+  "h": 150
  },
  "crowdstrike-wd5-crowdstrikecareers": {
   "file": "crowdstrike-wd5-crowdstrikecareers.png",
@@ -609,15 +1054,35 @@
   "w": 256,
   "h": 256
  },
+ "datacamp": {
+  "file": "datacamp.png",
+  "w": 64,
+  "h": 64
+ },
  "datadog": {
   "file": "datadog.png",
   "w": 256,
   "h": 256
  },
+ "dataiku": {
+  "file": "dataiku.png",
+  "w": 48,
+  "h": 48
+ },
+ "datalab": {
+  "file": "datalab.png",
+  "w": 180,
+  "h": 180
+ },
  "dataleap": {
   "file": "dataleap.png",
   "w": 180,
   "h": 180
+ },
+ "datasnipper": {
+  "file": "datasnipper.png",
+  "w": 152,
+  "h": 152
  },
  "david-ai": {
   "file": "david-ai.png",
@@ -639,6 +1104,11 @@
   "w": 64,
   "h": 64
  },
+ "deepjudge": {
+  "file": "deepjudge.png",
+  "w": 256,
+  "h": 256
+ },
  "deepl": {
   "file": "deepl.png",
   "w": 180,
@@ -649,15 +1119,45 @@
   "w": 192,
   "h": 192
  },
+ "deepnote": {
+  "file": "deepnote.png",
+  "w": 256,
+  "h": 256
+ },
+ "deepsetai": {
+  "file": "deepsetai.png",
+  "w": 256,
+  "h": 256
+ },
  "deliveroo": {
   "file": "deliveroo.png",
   "w": 180,
   "h": 180
  },
+ "descript": {
+  "file": "descript.png",
+  "w": 180,
+  "h": 180
+ },
+ "dex": {
+  "file": "dex.png",
+  "w": 48,
+  "h": 48
+ },
  "dexterity": {
   "file": "dexterity.png",
   "w": 256,
   "h": 256
+ },
+ "diligencesquared": {
+  "file": "diligencesquared.png",
+  "w": 180,
+  "h": 180
+ },
+ "diligentrobotics": {
+  "file": "diligentrobotics.png",
+  "w": 100,
+  "h": 100
  },
  "discord": {
   "file": "discord.png",
@@ -684,10 +1184,45 @@
   "w": 180,
   "h": 180
  },
+ "dominodatalab": {
+  "file": "dominodatalab.png",
+  "w": 48,
+  "h": 48
+ },
+ "doordashusa": {
+  "file": "doordashusa.png",
+  "w": 256,
+  "h": 256
+ },
  "drata": {
   "file": "drata.png",
   "w": 180,
   "h": 180
+ },
+ "dropbox": {
+  "file": "dropbox.png",
+  "w": 256,
+  "h": 256
+ },
+ "duolingo": {
+  "file": "duolingo.png",
+  "w": 180,
+  "h": 180
+ },
+ "dust": {
+  "file": "dust.png",
+  "w": 228,
+  "h": 228
+ },
+ "dyna-robotics": {
+  "file": "dyna-robotics.svg",
+  "w": 128,
+  "h": 128
+ },
+ "e2b": {
+  "file": "e2b.png",
+  "w": 256,
+  "h": 256
  },
  "edel-fa-us2-oraclecloud-com-cx-2001": {
   "file": "edel-fa-us2-oraclecloud-com-cx-2001.png",
@@ -709,13 +1244,38 @@
   "w": 180,
   "h": 180
  },
+ "elicit": {
+  "file": "elicit.png",
+  "w": 256,
+  "h": 256
+ },
+ "eliseai": {
+  "file": "eliseai.png",
+  "w": 180,
+  "h": 180
+ },
  "elixirr": {
   "file": "elixirr.png",
   "w": 200,
   "h": 200
  },
+ "ello": {
+  "file": "ello.png",
+  "w": 96,
+  "h": 96
+ },
  "eloquentai": {
   "file": "eloquentai.png",
+  "w": 256,
+  "h": 256
+ },
+ "ema": {
+  "file": "ema.png",
+  "w": 256,
+  "h": 256
+ },
+ "empirical": {
+  "file": "empirical.png",
   "w": 256,
   "h": 256
  },
@@ -734,6 +1294,36 @@
   "w": 64,
   "h": 64
  },
+ "enpal": {
+  "file": "enpal.png",
+  "w": 256,
+  "h": 256
+ },
+ "entain": {
+  "file": "entain.png",
+  "w": 180,
+  "h": 180
+ },
+ "entrata": {
+  "file": "entrata.png",
+  "w": 256,
+  "h": 256
+ },
+ "epicgames": {
+  "file": "epicgames.png",
+  "w": 256,
+  "h": 256
+ },
+ "epidemic-sound": {
+  "file": "epidemic-sound.png",
+  "w": 128,
+  "h": 128
+ },
+ "epoch-ai": {
+  "file": "epoch-ai.svg",
+  "w": 32,
+  "h": 32
+ },
  "equifax-wd5-external": {
   "file": "equifax-wd5-external.png",
   "w": 57,
@@ -749,6 +1339,21 @@
   "w": 57,
   "h": 57
  },
+ "eudia": {
+  "file": "eudia.png",
+  "w": 180,
+  "h": 180
+ },
+ "eve": {
+  "file": "eve.png",
+  "w": 180,
+  "h": 180
+ },
+ "eworgmbh": {
+  "file": "eworgmbh.png",
+  "w": 256,
+  "h": 256
+ },
  "exa": {
   "file": "exa.png",
   "w": 256,
@@ -758,6 +1363,11 @@
   "file": "experian.png",
   "w": 512,
   "h": 512
+ },
+ "extropic": {
+  "file": "extropic.png",
+  "w": 48,
+  "h": 48
  },
  "fa-extu-saasfaprod1-fa-ocs-oraclecloud-com-cx-1": {
   "file": "fa-extu-saasfaprod1-fa-ocs-oraclecloud-com-cx-1.png",
@@ -779,13 +1389,48 @@
   "w": 192,
   "h": 192
  },
+ "fanduel": {
+  "file": "fanduel.png",
+  "w": 321,
+  "h": 317
+ },
+ "fastly": {
+  "file": "fastly.png",
+  "w": 48,
+  "h": 48
+ },
+ "featherlessai": {
+  "file": "featherlessai.png",
+  "w": 256,
+  "h": 256
+ },
+ "federato": {
+  "file": "federato.png",
+  "w": 256,
+  "h": 256
+ },
  "fico-wd1-external": {
   "file": "fico-wd1-external.png",
   "w": 200,
   "h": 200
  },
+ "fictiv": {
+  "file": "fictiv.png",
+  "w": 256,
+  "h": 256
+ },
  "fiddler-ai": {
   "file": "fiddler-ai.png",
+  "w": 256,
+  "h": 256
+ },
+ "field-ai": {
+  "file": "field-ai.png",
+  "w": 256,
+  "h": 256
+ },
+ "fieldguide": {
+  "file": "fieldguide.png",
   "w": 256,
   "h": 256
  },
@@ -799,6 +1444,11 @@
   "w": 320,
   "h": 320
  },
+ "filevine": {
+  "file": "filevine.png",
+  "w": 180,
+  "h": 180
+ },
  "finvest": {
   "file": "finvest.svg",
   "w": 256,
@@ -809,6 +1459,11 @@
   "w": 48,
   "h": 48
  },
+ "fireworks": {
+  "file": "fireworks.png",
+  "w": 180,
+  "h": 180
+ },
  "fireworksai": {
   "file": "fireworksai.png",
   "w": 180,
@@ -818,6 +1473,11 @@
   "file": "fis-wd5-searchjobs.png",
   "w": 180,
   "h": 180
+ },
+ "fiserv-wd5-ext": {
+  "file": "fiserv-wd5-ext.png",
+  "w": 256,
+  "h": 256
  },
  "fivetran": {
   "file": "fivetran.png",
@@ -844,10 +1504,25 @@
   "w": 180,
   "h": 180
  },
+ "fluidstack": {
+  "file": "fluidstack.png",
+  "w": 256,
+  "h": 256
+ },
+ "fonoa": {
+  "file": "fonoa.png",
+  "w": 180,
+  "h": 180
+ },
  "fractile": {
   "file": "fractile.png",
   "w": 48,
   "h": 48
+ },
+ "freed": {
+  "file": "freed.png",
+  "w": 256,
+  "h": 256
  },
  "freenome": {
   "file": "freenome.png",
@@ -858,6 +1533,11 @@
   "file": "freshworks.png",
   "w": 180,
   "h": 180
+ },
+ "fundamental": {
+  "file": "fundamental.png",
+  "w": 200,
+  "h": 200
  },
  "fundingcircle": {
   "file": "fundingcircle.png",
@@ -889,10 +1569,20 @@
   "w": 256,
   "h": 256
  },
+ "generatebiomedicines": {
+  "file": "generatebiomedicines.png",
+  "w": 256,
+  "h": 256
+ },
  "genesis": {
   "file": "genesis.png",
   "w": 129,
   "h": 129
+ },
+ "genmo": {
+  "file": "genmo.png",
+  "w": 180,
+  "h": 180
  },
  "gensyn": {
   "file": "gensyn.png",
@@ -901,6 +1591,16 @@
  },
  "getzuma": {
   "file": "getzuma.png",
+  "w": 256,
+  "h": 256
+ },
+ "gigaml": {
+  "file": "gigaml.png",
+  "w": 64,
+  "h": 64
+ },
+ "ginkgobioworks": {
+  "file": "ginkgobioworks.png",
   "w": 256,
   "h": 256
  },
@@ -919,20 +1619,55 @@
   "w": 256,
   "h": 256
  },
+ "globalizationpartners": {
+  "file": "globalizationpartners.png",
+  "w": 48,
+  "h": 48
+ },
  "goatgroup": {
   "file": "goatgroup.png",
   "w": 105,
   "h": 105
+ },
+ "godaddy": {
+  "file": "godaddy.png",
+  "w": 256,
+  "h": 256
  },
  "gongio": {
   "file": "gongio.png",
   "w": 180,
   "h": 180
  },
+ "goodfire": {
+  "file": "goodfire.png",
+  "w": 256,
+  "h": 256
+ },
+ "govdash": {
+  "file": "govdash.svg",
+  "w": 49,
+  "h": 52
+ },
+ "grab": {
+  "file": "grab.png",
+  "w": 96,
+  "h": 96
+ },
+ "gradient": {
+  "file": "gradient.png",
+  "w": 100,
+  "h": 100
+ },
  "gradient-labs": {
   "file": "gradient-labs.png",
   "w": 180,
   "h": 180
+ },
+ "grafanalabs": {
+  "file": "grafanalabs.png",
+  "w": 256,
+  "h": 256
  },
  "granola": {
   "file": "granola.png",
@@ -944,15 +1679,30 @@
   "w": 512,
   "h": 512
  },
+ "graymatter-robotics": {
+  "file": "graymatter-robotics.png",
+  "w": 180,
+  "h": 180
+ },
  "greptile": {
   "file": "greptile.png",
   "w": 256,
   "h": 256
  },
+ "grow-therapy": {
+  "file": "grow-therapy.svg",
+  "w": 23,
+  "h": 28
+ },
  "gsk-wd5-gskcareers": {
   "file": "gsk-wd5-gskcareers.png",
   "w": 152,
   "h": 152
+ },
+ "gumloop": {
+  "file": "gumloop.png",
+  "w": 64,
+  "h": 64
  },
  "gusto": {
   "file": "gusto.png",
@@ -984,6 +1734,16 @@
   "w": 256,
   "h": 256
  },
+ "handshake": {
+  "file": "handshake.svg",
+  "w": 864,
+  "h": 761
+ },
+ "harmonic": {
+  "file": "harmonic.png",
+  "w": 180,
+  "h": 180
+ },
  "harperinsure": {
   "file": "harperinsure.svg",
   "w": 400,
@@ -994,8 +1754,18 @@
   "w": 256,
   "h": 256
  },
+ "hatch": {
+  "file": "hatch.png",
+  "w": 256,
+  "h": 256
+ },
  "hcompany": {
   "file": "hcompany.png",
+  "w": 256,
+  "h": 256
+ },
+ "headway": {
+  "file": "headway.png",
   "w": 256,
   "h": 256
  },
@@ -1019,6 +1789,21 @@
   "w": 180,
   "h": 180
  },
+ "hellofresh": {
+  "file": "hellofresh.png",
+  "w": 256,
+  "h": 256
+ },
+ "helm-ai": {
+  "file": "helm-ai.png",
+  "w": 256,
+  "h": 256
+ },
+ "helsing": {
+  "file": "helsing.png",
+  "w": 256,
+  "h": 256
+ },
  "hextechnologies": {
   "file": "hextechnologies.svg",
   "w": 512,
@@ -1039,10 +1824,35 @@
   "w": 48,
   "h": 48
  },
+ "hinge-health": {
+  "file": "hinge-health.png",
+  "w": 192,
+  "h": 192
+ },
  "hiscox-wd3-hiscox-external-site": {
   "file": "hiscox-wd3-hiscox-external-site.png",
   "w": 180,
   "h": 180
+ },
+ "hive": {
+  "file": "hive.png",
+  "w": 180,
+  "h": 180
+ },
+ "homebase": {
+  "file": "homebase.png",
+  "w": 256,
+  "h": 256
+ },
+ "honeycomb": {
+  "file": "honeycomb.png",
+  "w": 48,
+  "h": 48
+ },
+ "horizon3ai": {
+  "file": "horizon3ai.png",
+  "w": 256,
+  "h": 256
  },
  "hsbc-eightfold-ai-hsbc-com": {
   "file": "hsbc-eightfold-ai-hsbc-com.png",
@@ -1054,25 +1864,90 @@
   "w": 288,
   "h": 288
  },
+ "hud": {
+  "file": "hud.png",
+  "w": 256,
+  "h": 256
+ },
+ "huggingface": {
+  "file": "huggingface.png",
+  "w": 256,
+  "h": 256
+ },
  "humaans": {
   "file": "humaans.png",
   "w": 256,
   "h": 256
+ },
+ "humble-robotics": {
+  "file": "humble-robotics.png",
+  "w": 256,
+  "h": 256
+ },
+ "humeai": {
+  "file": "humeai.png",
+  "w": 48,
+  "h": 48
+ },
+ "hyperbolic": {
+  "file": "hyperbolic.png",
+  "w": 180,
+  "h": 180
+ },
+ "hyperbound": {
+  "file": "hyperbound.png",
+  "w": 180,
+  "h": 180
  },
  "hyperexponential": {
   "file": "hyperexponential.png",
   "w": 64,
   "h": 64
  },
+ "iambic-therapeutics": {
+  "file": "iambic-therapeutics.png",
+  "w": 180,
+  "h": 180
+ },
  "icarus": {
   "file": "icarus.png",
   "w": 100,
   "h": 100
  },
+ "iceye": {
+  "file": "iceye.png",
+  "w": 64,
+  "h": 64
+ },
+ "illumio": {
+  "file": "illumio.png",
+  "w": 180,
+  "h": 180
+ },
+ "imbue": {
+  "file": "imbue.png",
+  "w": 64,
+  "h": 64
+ },
  "imc": {
   "file": "imc.png",
   "w": 256,
   "h": 256
+ },
+ "immersivelabs": {
+  "file": "immersivelabs.png",
+  "w": 256,
+  "h": 256
+ },
+ "inceptive": {
+  "file": "inceptive.png",
+  "w": 256,
+  "h": 256
+ },
+ "inferact": {
+  "file": "inferact.png",
+  "w": 180,
+  "h": 180
  },
  "inflectionai": {
   "file": "inflectionai.png",
@@ -1083,6 +1958,11 @@
   "file": "inkeep.png",
   "w": 320,
   "h": 320
+ },
+ "insitro": {
+  "file": "insitro.png",
+  "w": 256,
+  "h": 256
  },
  "instacart": {
   "file": "instacart.png",
@@ -1104,10 +1984,35 @@
   "w": 180,
   "h": 180
  },
+ "interfere": {
+  "file": "interfere.png",
+  "w": 180,
+  "h": 180
+ },
+ "interview-kickstart": {
+  "file": "interview-kickstart.png",
+  "w": 256,
+  "h": 256
+ },
  "invisibletech": {
   "file": "invisibletech.png",
   "w": 256,
   "h": 256
+ },
+ "inworld-ai": {
+  "file": "inworld-ai.png",
+  "w": 180,
+  "h": 180
+ },
+ "ionq": {
+  "file": "ionq.png",
+  "w": 256,
+  "h": 256
+ },
+ "isee": {
+  "file": "isee.png",
+  "w": 180,
+  "h": 180
  },
  "isomorphiclabs": {
   "file": "isomorphiclabs.png",
@@ -1124,15 +2029,30 @@
   "w": 512,
   "h": 512
  },
+ "jetbrains": {
+  "file": "jetbrains.png",
+  "w": 180,
+  "h": 180
+ },
  "jfrog": {
   "file": "jfrog.png",
   "w": 86,
   "h": 83
  },
+ "julius": {
+  "file": "julius.png",
+  "w": 196,
+  "h": 196
+ },
  "jumptrading": {
   "file": "jumptrading.png",
   "w": 256,
   "h": 256
+ },
+ "juro": {
+  "file": "juro.png",
+  "w": 180,
+  "h": 180
  },
  "justworks": {
   "file": "justworks.png",
@@ -1144,6 +2064,16 @@
   "w": 160,
   "h": 160
  },
+ "kalepa": {
+  "file": "kalepa.png",
+  "w": 256,
+  "h": 256
+ },
+ "karya": {
+  "file": "karya.png",
+  "w": 256,
+  "h": 256
+ },
  "kastle": {
   "file": "kastle.png",
   "w": 65,
@@ -1151,6 +2081,16 @@
  },
  "klaviyo": {
   "file": "klaviyo.png",
+  "w": 256,
+  "h": 256
+ },
+ "klue": {
+  "file": "klue.png",
+  "w": 180,
+  "h": 180
+ },
+ "knowtex": {
+  "file": "knowtex.png",
   "w": 256,
   "h": 256
  },
@@ -1164,6 +2104,21 @@
   "w": 180,
   "h": 201
  },
+ "kong": {
+  "file": "kong.png",
+  "w": 181,
+  "h": 181
+ },
+ "krafton": {
+  "file": "krafton.png",
+  "w": 256,
+  "h": 256
+ },
+ "krea": {
+  "file": "krea.png",
+  "w": 192,
+  "h": 192
+ },
  "labelbox": {
   "file": "labelbox.png",
   "w": 480,
@@ -1174,13 +2129,33 @@
   "w": 256,
   "h": 256
  },
+ "lambda": {
+  "file": "lambda.png",
+  "w": 180,
+  "h": 180
+ },
+ "lancedb": {
+  "file": "lancedb.png",
+  "w": 256,
+  "h": 256
+ },
  "langchain": {
   "file": "langchain.png",
   "w": 256,
   "h": 256
  },
+ "langdock": {
+  "file": "langdock.png",
+  "w": 180,
+  "h": 180
+ },
  "langfuse": {
   "file": "langfuse.png",
+  "w": 180,
+  "h": 180
+ },
+ "latent": {
+  "file": "latent.png",
   "w": 180,
   "h": 180
  },
@@ -1194,6 +2169,16 @@
   "w": 96,
   "h": 96
  },
+ "legion": {
+  "file": "legion.png",
+  "w": 180,
+  "h": 180
+ },
+ "legionhealth": {
+  "file": "legionhealth.png",
+  "w": 256,
+  "h": 256
+ },
  "legora": {
   "file": "legora.png",
   "w": 360,
@@ -1204,25 +2189,85 @@
   "w": 144,
   "h": 144
  },
+ "letta": {
+  "file": "letta.png",
+  "w": 256,
+  "h": 256
+ },
+ "levelai": {
+  "file": "levelai.png",
+  "w": 180,
+  "h": 180
+ },
+ "lgairesearch": {
+  "file": "lgairesearch.png",
+  "w": 256,
+  "h": 256
+ },
  "lightmatter": {
   "file": "lightmatter.png",
   "w": 180,
   "h": 180
+ },
+ "lightningai": {
+  "file": "lightningai.png",
+  "w": 48,
+  "h": 48
+ },
+ "lilasciences": {
+  "file": "lilasciences.png",
+  "w": 256,
+  "h": 256
+ },
+ "linear": {
+  "file": "linear.png",
+  "w": 180,
+  "h": 180
+ },
+ "linkup": {
+  "file": "linkup.png",
+  "w": 400,
+  "h": 400
  },
  "liquid": {
   "file": "liquid.png",
   "w": 256,
   "h": 256
  },
+ "listenlabs": {
+  "file": "listenlabs.png",
+  "w": 64,
+  "h": 64
+ },
+ "litellm": {
+  "file": "litellm.png",
+  "w": 180,
+  "h": 180
+ },
  "liveflow": {
   "file": "liveflow.png",
   "w": 480,
   "h": 480
  },
+ "livekit": {
+  "file": "livekit.png",
+  "w": 180,
+  "h": 180
+ },
  "llamaindex": {
   "file": "llamaindex.png",
   "w": 180,
   "h": 180
+ },
+ "loadsmart": {
+  "file": "loadsmart.png",
+  "w": 76,
+  "h": 76
+ },
+ "locusrobotics": {
+  "file": "locusrobotics.png",
+  "w": 256,
+  "h": 256
  },
  "lovable": {
   "file": "lovable.png",
@@ -1244,20 +2289,45 @@
   "w": 48,
   "h": 48
  },
+ "luminance-1": {
+  "file": "luminance-1.png",
+  "w": 200,
+  "h": 200
+ },
  "lyft": {
   "file": "lyft.png",
   "w": 150,
   "h": 150
+ },
+ "lyrahealth": {
+  "file": "lyrahealth.png",
+  "w": 180,
+  "h": 180
+ },
+ "mach9": {
+  "file": "mach9.png",
+  "w": 256,
+  "h": 256
  },
  "magic-dev": {
   "file": "magic-dev.png",
   "w": 48,
   "h": 48
  },
+ "make": {
+  "file": "make.png",
+  "w": 180,
+  "h": 180
+ },
  "mangroup": {
   "file": "mangroup.png",
   "w": 48,
   "h": 48
+ },
+ "manifoldbio": {
+  "file": "manifoldbio.png",
+  "w": 256,
+  "h": 256
  },
  "mashgin": {
   "file": "mashgin.png",
@@ -1269,6 +2339,16 @@
   "w": 180,
   "h": 180
  },
+ "matchgroup": {
+  "file": "matchgroup.png",
+  "w": 180,
+  "h": 180
+ },
+ "matillion": {
+  "file": "matillion.png",
+  "w": 180,
+  "h": 180
+ },
  "matx": {
   "file": "matx.png",
   "w": 180,
@@ -1276,6 +2356,11 @@
  },
  "maven-agi": {
   "file": "maven-agi.png",
+  "w": 256,
+  "h": 256
+ },
+ "mavenclinic": {
+  "file": "mavenclinic.png",
   "w": 256,
   "h": 256
  },
@@ -1309,15 +2394,40 @@
   "w": 256,
   "h": 256
  },
+ "meshy": {
+  "file": "meshy.png",
+  "w": 48,
+  "h": 48
+ },
+ "metaview": {
+  "file": "metaview.png",
+  "w": 180,
+  "h": 180
+ },
  "meticulous": {
   "file": "meticulous.png",
   "w": 256,
   "h": 256
  },
+ "metriport": {
+  "file": "metriport.png",
+  "w": 256,
+  "h": 256
+ },
+ "metrostarsystems": {
+  "file": "metrostarsystems.png",
+  "w": 64,
+  "h": 64
+ },
  "middesk": {
   "file": "middesk.png",
   "w": 180,
   "h": 180
+ },
+ "midjourney": {
+  "file": "midjourney.png",
+  "w": 256,
+  "h": 256
  },
  "mindfoundry": {
   "file": "mindfoundry.png",
@@ -1334,6 +2444,11 @@
   "w": 256,
   "h": 256
  },
+ "mistral-ai": {
+  "file": "mistral-ai.svg",
+  "w": 183,
+  "h": 183
+ },
  "mixpanel": {
   "file": "mixpanel.png",
   "w": 180,
@@ -1349,10 +2464,25 @@
   "w": 270,
   "h": 270
  },
+ "moloco": {
+  "file": "moloco.png",
+  "w": 180,
+  "h": 180
+ },
  "mongodb": {
   "file": "mongodb.png",
   "w": 64,
   "h": 64
+ },
+ "montecarlodata": {
+  "file": "montecarlodata.png",
+  "w": 256,
+  "h": 256
+ },
+ "monumental": {
+  "file": "monumental.png",
+  "w": 180,
+  "h": 180
  },
  "monzo": {
   "file": "monzo.svg",
@@ -1364,10 +2494,40 @@
   "w": 48,
   "h": 48
  },
+ "motional": {
+  "file": "motional.png",
+  "w": 48,
+  "h": 48
+ },
+ "motorway": {
+  "file": "motorway.png",
+  "w": 256,
+  "h": 256
+ },
  "multiplylabs": {
   "file": "multiplylabs.png",
   "w": 191,
   "h": 200
+ },
+ "multiverse": {
+  "file": "multiverse.png",
+  "w": 256,
+  "h": 256
+ },
+ "muonspace": {
+  "file": "muonspace.png",
+  "w": 180,
+  "h": 180
+ },
+ "mutiny": {
+  "file": "mutiny.svg",
+  "w": 64,
+  "h": 64
+ },
+ "mythic-ai-com": {
+  "file": "mythic-ai-com.png",
+  "w": 255,
+  "h": 256
  },
  "n26": {
   "file": "n26.png",
@@ -1399,13 +2559,53 @@
   "w": 180,
   "h": 180
  },
+ "neo4j": {
+  "file": "neo4j.png",
+  "w": 180,
+  "h": 180
+ },
  "netcompany1": {
   "file": "netcompany1.png",
   "w": 180,
   "h": 180
  },
+ "netic": {
+  "file": "netic.png",
+  "w": 256,
+  "h": 256
+ },
  "netomi": {
   "file": "netomi.png",
+  "w": 180,
+  "h": 180
+ },
+ "netradyne": {
+  "file": "netradyne.png",
+  "w": 180,
+  "h": 180
+ },
+ "netskope": {
+  "file": "netskope.png",
+  "w": 180,
+  "h": 180
+ },
+ "neuralconcept": {
+  "file": "neuralconcept.png",
+  "w": 256,
+  "h": 256
+ },
+ "neuralink": {
+  "file": "neuralink.png",
+  "w": 96,
+  "h": 96
+ },
+ "newrelic": {
+  "file": "newrelic.png",
+  "w": 180,
+  "h": 180
+ },
+ "nidus-technologies": {
+  "file": "nidus-technologies.png",
   "w": 180,
   "h": 180
  },
@@ -1414,18 +2614,43 @@
   "w": 256,
   "h": 256
  },
+ "nooks": {
+  "file": "nooks.png",
+  "w": 180,
+  "h": 180
+ },
  "normalcomputing": {
   "file": "normalcomputing.png",
   "w": 180,
   "h": 180
+ },
+ "nory": {
+  "file": "nory.png",
+  "w": 256,
+  "h": 256
  },
  "notion": {
   "file": "notion.png",
   "w": 512,
   "h": 512
  },
+ "nousresearch": {
+  "file": "nousresearch.png",
+  "w": 48,
+  "h": 48
+ },
+ "novita-ai": {
+  "file": "novita-ai.png",
+  "w": 256,
+  "h": 256
+ },
  "nscaleoperationsukltd": {
   "file": "nscaleoperationsukltd.png",
+  "w": 256,
+  "h": 256
+ },
+ "nubank": {
+  "file": "nubank.png",
   "w": 256,
   "h": 256
  },
@@ -1439,8 +2664,23 @@
   "w": 256,
   "h": 256
  },
+ "oaknorth": {
+  "file": "oaknorth.png",
+  "w": 256,
+  "h": 256
+ },
  "observeai": {
   "file": "observeai.png",
+  "w": 256,
+  "h": 256
+ },
+ "ocadogroup": {
+  "file": "ocadogroup.png",
+  "w": 180,
+  "h": 180
+ },
+ "octave": {
+  "file": "octave.png",
   "w": 256,
   "h": 256
  },
@@ -1449,18 +2689,53 @@
   "w": 48,
   "h": 48
  },
+ "odeko": {
+  "file": "odeko.png",
+  "w": 180,
+  "h": 180
+ },
  "okta": {
   "file": "okta.png",
   "w": 57,
   "h": 57
+ },
+ "okx": {
+  "file": "okx.png",
+  "w": 200,
+  "h": 200
+ },
+ "omnea": {
+  "file": "omnea.png",
+  "w": 64,
+  "h": 64
  },
  "onebrief": {
   "file": "onebrief.png",
   "w": 256,
   "h": 256
  },
+ "oneleet": {
+  "file": "oneleet.png",
+  "w": 360,
+  "h": 360
+ },
+ "oneschema": {
+  "file": "oneschema.png",
+  "w": 180,
+  "h": 180
+ },
+ "onyx": {
+  "file": "onyx.png",
+  "w": 256,
+  "h": 256
+ },
  "openai": {
   "file": "openai.png",
+  "w": 180,
+  "h": 180
+ },
+ "openart": {
+  "file": "openart.png",
   "w": 180,
   "h": 180
  },
@@ -1484,13 +2759,48 @@
   "w": 192,
   "h": 192
  },
+ "opusclip": {
+  "file": "opusclip.png",
+  "w": 256,
+  "h": 256
+ },
+ "orbital": {
+  "file": "orbital.png",
+  "w": 180,
+  "h": 180
+ },
+ "oscar": {
+  "file": "oscar.png",
+  "w": 180,
+  "h": 180
+ },
  "otterai": {
   "file": "otterai.png",
   "w": 256,
   "h": 256
  },
+ "oura": {
+  "file": "oura.png",
+  "w": 180,
+  "h": 180
+ },
+ "output": {
+  "file": "output.png",
+  "w": 180,
+  "h": 180
+ },
  "outreach": {
   "file": "outreach.png",
+  "w": 256,
+  "h": 256
+ },
+ "outset": {
+  "file": "outset.svg",
+  "w": 747.02,
+  "h": 747.03
+ },
+ "outsight": {
+  "file": "outsight.png",
   "w": 256,
   "h": 256
  },
@@ -1509,10 +2819,45 @@
   "w": 256,
   "h": 256
  },
+ "paddle": {
+  "file": "paddle.png",
+  "w": 310,
+  "h": 310
+ },
+ "pagerduty": {
+  "file": "pagerduty.svg",
+  "w": 450,
+  "h": 450
+ },
+ "pairteam": {
+  "file": "pairteam.png",
+  "w": 256,
+  "h": 256
+ },
  "palantir": {
   "file": "palantir.svg",
   "w": 218,
   "h": 218
+ },
+ "paradox": {
+  "file": "paradox.png",
+  "w": 256,
+  "h": 256
+ },
+ "parallel": {
+  "file": "parallel.png",
+  "w": 180,
+  "h": 180
+ },
+ "parallel-bio": {
+  "file": "parallel-bio.svg",
+  "w": 256,
+  "h": 256
+ },
+ "paralleldomain": {
+  "file": "paralleldomain.png",
+  "w": 180,
+  "h": 180
  },
  "parloa": {
   "file": "parloa.png",
@@ -1544,8 +2889,18 @@
   "w": 258,
   "h": 258
  },
+ "paysend": {
+  "file": "paysend.svg",
+  "w": 28,
+  "h": 26
+ },
  "pelago": {
   "file": "pelago.png",
+  "w": 180,
+  "h": 180
+ },
+ "pendo": {
+  "file": "pendo.png",
   "w": 180,
   "h": 180
  },
@@ -1558,6 +2913,16 @@
   "file": "people-ai.png",
   "w": 256,
   "h": 256
+ },
+ "peopleplus-wd3-scb-careers": {
+  "file": "peopleplus-wd3-scb-careers.png",
+  "w": 256,
+  "h": 256
+ },
+ "periodic-labs": {
+  "file": "periodic-labs.png",
+  "w": 64,
+  "h": 64
  },
  "permitflow": {
   "file": "permitflow.svg",
@@ -1574,6 +2939,21 @@
   "w": 180,
   "h": 180
  },
+ "phasecraft-1": {
+  "file": "phasecraft-1.png",
+  "w": 64,
+  "h": 64
+ },
+ "phonic": {
+  "file": "phonic.svg",
+  "w": 28,
+  "h": 28
+ },
+ "photoroom": {
+  "file": "photoroom.png",
+  "w": 180,
+  "h": 180
+ },
  "physicalintelligence": {
   "file": "physicalintelligence.png",
   "w": 48,
@@ -1581,6 +2961,11 @@
  },
  "physicsx": {
   "file": "physicsx.png",
+  "w": 256,
+  "h": 256
+ },
+ "pigment": {
+  "file": "pigment.png",
   "w": 256,
   "h": 256
  },
@@ -1608,6 +2993,16 @@
   "file": "plaid.png",
   "w": 180,
   "h": 180
+ },
+ "planetlabs": {
+  "file": "planetlabs.png",
+  "w": 180,
+  "h": 180
+ },
+ "planetscale": {
+  "file": "planetscale.png",
+  "w": 512,
+  "h": 512
  },
  "plus-2": {
   "file": "plus-2.svg",
@@ -1639,6 +3034,11 @@
   "w": 180,
   "h": 180
  },
+ "postera": {
+  "file": "postera.png",
+  "w": 256,
+  "h": 256
+ },
  "posthog": {
   "file": "posthog.png",
   "w": 256,
@@ -1649,23 +3049,73 @@
   "w": 256,
   "h": 256
  },
+ "postscript": {
+  "file": "postscript.png",
+  "w": 48,
+  "h": 48
+ },
+ "preply": {
+  "file": "preply.png",
+  "w": 180,
+  "h": 180
+ },
+ "primeintellect": {
+  "file": "primeintellect.png",
+  "w": 256,
+  "h": 256
+ },
+ "probablygenetic": {
+  "file": "probablygenetic.png",
+  "w": 256,
+  "h": 256
+ },
  "prodigal": {
   "file": "prodigal.png",
   "w": 256,
   "h": 256
+ },
+ "project44": {
+  "file": "project44.png",
+  "w": 180,
+  "h": 180
  },
  "prolific": {
   "file": "prolific.png",
   "w": 48,
   "h": 48
  },
+ "promise": {
+  "file": "promise.png",
+  "w": 256,
+  "h": 256
+ },
+ "proton": {
+  "file": "proton.png",
+  "w": 180,
+  "h": 180
+ },
  "prox": {
   "file": "prox.png",
   "w": 48,
   "h": 48
  },
+ "proxima-fusion": {
+  "file": "proxima-fusion.png",
+  "w": 180,
+  "h": 180
+ },
+ "psiquantum": {
+  "file": "psiquantum.png",
+  "w": 100,
+  "h": 100
+ },
  "pylon": {
   "file": "pylon.png",
+  "w": 180,
+  "h": 180
+ },
+ "qdrant-tech": {
+  "file": "qdrant-tech.png",
   "w": 180,
   "h": 180
  },
@@ -1674,15 +3124,40 @@
   "w": 192,
   "h": 105
  },
+ "quantexa": {
+  "file": "quantexa.png",
+  "w": 256,
+  "h": 256
+ },
+ "quberesearchandtechnologies": {
+  "file": "quberesearchandtechnologies.png",
+  "w": 256,
+  "h": 256
+ },
  "quilter-wd3-external-career-site": {
   "file": "quilter-wd3-external-career-site.png",
   "w": 180,
   "h": 180
  },
+ "quora": {
+  "file": "quora.png",
+  "w": 256,
+  "h": 256
+ },
  "qventus": {
   "file": "qventus.png",
   "w": 180,
   "h": 180
+ },
+ "radai": {
+  "file": "radai.png",
+  "w": 180,
+  "h": 180
+ },
+ "radiant": {
+  "file": "radiant.png",
+  "w": 256,
+  "h": 256
  },
  "rain": {
   "file": "rain.png",
@@ -1694,10 +3169,45 @@
   "w": 180,
   "h": 180
  },
+ "ranger": {
+  "file": "ranger.png",
+  "w": 256,
+  "h": 256
+ },
+ "raspberry": {
+  "file": "raspberry.png",
+  "w": 180,
+  "h": 180
+ },
+ "reacher": {
+  "file": "reacher.png",
+  "w": 48,
+  "h": 48
+ },
+ "recall": {
+  "file": "recall.png",
+  "w": 256,
+  "h": 256
+ },
+ "recursionpharmaceuticals": {
+  "file": "recursionpharmaceuticals.png",
+  "w": 256,
+  "h": 256
+ },
+ "recycleye": {
+  "file": "recycleye.png",
+  "w": 180,
+  "h": 180
+ },
  "reddit": {
   "file": "reddit.png",
   "w": 64,
   "h": 64
+ },
+ "redpanda-data": {
+  "file": "redpanda-data.png",
+  "w": 256,
+  "h": 256
  },
  "reducto": {
   "file": "reducto.png",
@@ -1709,6 +3219,11 @@
   "w": 180,
   "h": 180
  },
+ "reflexrobotics": {
+  "file": "reflexrobotics.png",
+  "w": 256,
+  "h": 256
+ },
  "regal-ai": {
   "file": "regal-ai.png",
   "w": 256,
@@ -1719,6 +3234,21 @@
   "w": 128,
   "h": 128
  },
+ "relativity": {
+  "file": "relativity.png",
+  "w": 100,
+  "h": 100
+ },
+ "relevanceai": {
+  "file": "relevanceai.png",
+  "w": 256,
+  "h": 256
+ },
+ "relex": {
+  "file": "relex.png",
+  "w": 180,
+  "h": 180
+ },
  "relx-wd3-relx": {
   "file": "relx-wd3-relx.png",
   "w": 64,
@@ -1728,6 +3258,11 @@
   "file": "remotecom.svg",
   "w": 512,
   "h": 512
+ },
+ "render": {
+  "file": "render.svg",
+  "w": 24,
+  "h": 24
  },
  "replit": {
   "file": "replit.png",
@@ -1749,10 +3284,35 @@
   "w": 512,
   "h": 512
  },
+ "rho": {
+  "file": "rho.png",
+  "w": 100,
+  "h": 100
+ },
  "rime": {
   "file": "rime.png",
   "w": 180,
   "h": 180
+ },
+ "ripple": {
+  "file": "ripple.png",
+  "w": 200,
+  "h": 200
+ },
+ "riskified": {
+  "file": "riskified.png",
+  "w": 256,
+  "h": 256
+ },
+ "riverlane": {
+  "file": "riverlane.png",
+  "w": 48,
+  "h": 48
+ },
+ "robco": {
+  "file": "robco.png",
+  "w": 256,
+  "h": 256
  },
  "robin-ai": {
   "file": "robin-ai.png",
@@ -1774,6 +3334,11 @@
   "w": 256,
   "h": 256
  },
+ "rocketlab": {
+  "file": "rocketlab.png",
+  "w": 48,
+  "h": 48
+ },
  "rogo": {
   "file": "rogo.png",
   "w": 256,
@@ -1789,6 +3354,16 @@
   "w": 180,
   "h": 180
  },
+ "rubrik": {
+  "file": "rubrik.png",
+  "w": 180,
+  "h": 180
+ },
+ "rula": {
+  "file": "rula.png",
+  "w": 48,
+  "h": 48
+ },
  "runpod": {
   "file": "runpod.png",
   "w": 256,
@@ -1796,6 +3371,11 @@
  },
  "runway": {
   "file": "runway.png",
+  "w": 320,
+  "h": 320
+ },
+ "runway-ml": {
+  "file": "runway-ml.png",
   "w": 320,
   "h": 320
  },
@@ -1829,6 +3409,11 @@
   "w": 512,
   "h": 512
  },
+ "sandboxaq": {
+  "file": "sandboxaq.png",
+  "w": 256,
+  "h": 256
+ },
  "saronic": {
   "file": "saronic.png",
   "w": 64,
@@ -1839,8 +3424,18 @@
   "w": 344,
   "h": 341
  },
+ "sayari": {
+  "file": "sayari.png",
+  "w": 180,
+  "h": 180
+ },
  "scaleai": {
   "file": "scaleai.png",
+  "w": 180,
+  "h": 180
+ },
+ "scandit": {
+  "file": "scandit.png",
   "w": 180,
   "h": 180
  },
@@ -1874,6 +3469,11 @@
   "w": 48,
   "h": 48
  },
+ "sesame": {
+  "file": "sesame.png",
+  "w": 180,
+  "h": 180
+ },
  "shieldai": {
   "file": "shieldai.png",
   "w": 512,
@@ -1899,20 +3499,60 @@
   "w": 256,
   "h": 256
  },
+ "signal-ai": {
+  "file": "signal-ai.png",
+  "w": 180,
+  "h": 180
+ },
+ "signoz": {
+  "file": "signoz.png",
+  "w": 180,
+  "h": 180
+ },
  "sim": {
   "file": "sim.png",
   "w": 256,
   "h": 256
+ },
+ "simile": {
+  "file": "simile.svg",
+  "w": 48,
+  "h": 48
  },
  "simple-ai": {
   "file": "simple-ai.png",
   "w": 160,
   "h": 160
  },
+ "sipearl": {
+  "file": "sipearl.png",
+  "w": 180,
+  "h": 180
+ },
  "skydio": {
   "file": "skydio.png",
   "w": 180,
   "h": 180
+ },
+ "skyways": {
+  "file": "skyways.png",
+  "w": 180,
+  "h": 180
+ },
+ "slingshotai": {
+  "file": "slingshotai.png",
+  "w": 65,
+  "h": 64
+ },
+ "smarterdx": {
+  "file": "smarterdx.png",
+  "w": 180,
+  "h": 180
+ },
+ "smartlyio": {
+  "file": "smartlyio.png",
+  "w": 256,
+  "h": 256
  },
  "smartrecruiters": {
   "file": "smartrecruiters.png",
@@ -1949,6 +3589,11 @@
   "w": 152,
   "h": 152
  },
+ "sola": {
+  "file": "sola.png",
+  "w": 256,
+  "h": 256
+ },
  "solarisbank": {
   "file": "solarisbank.png",
   "w": 256,
@@ -1958,6 +3603,11 @@
   "file": "solveintelligence.png",
   "w": 256,
   "h": 256
+ },
+ "sonarsource": {
+  "file": "sonarsource.png",
+  "w": 180,
+  "h": 180
  },
  "soprasteria1": {
   "file": "soprasteria1.png",
@@ -1969,10 +3619,25 @@
   "w": 128,
   "h": 128
  },
+ "spaceium": {
+  "file": "spaceium.png",
+  "w": 180,
+  "h": 180
+ },
+ "spacex": {
+  "file": "spacex.png",
+  "w": 48,
+  "h": 48
+ },
  "speak": {
   "file": "speak.png",
   "w": 256,
   "h": 256
+ },
+ "speechify": {
+  "file": "speechify.png",
+  "w": 180,
+  "h": 180
  },
  "speechmatics": {
   "file": "speechmatics.png",
@@ -1999,6 +3664,11 @@
   "w": 256,
   "h": 256
  },
+ "spotify": {
+  "file": "spotify.png",
+  "w": 48,
+  "h": 48
+ },
  "spur": {
   "file": "spur.png",
   "w": 256,
@@ -2013,6 +3683,21 @@
   "file": "stabilityai.png",
   "w": 100,
   "h": 100
+ },
+ "stack-ai": {
+  "file": "stack-ai.svg",
+  "w": 20,
+  "h": 20
+ },
+ "stackblitz": {
+  "file": "stackblitz.svg",
+  "w": 16,
+  "h": 16
+ },
+ "stackone": {
+  "file": "stackone.png",
+  "w": 180,
+  "h": 180
  },
  "standardbots": {
   "file": "standardbots.png",
@@ -2064,13 +3749,33 @@
   "w": 48,
   "h": 48
  },
+ "superside": {
+  "file": "superside.png",
+  "w": 180,
+  "h": 180
+ },
  "surge-ai": {
   "file": "surge-ai.png",
   "w": 180,
   "h": 180
  },
+ "swayable": {
+  "file": "swayable.svg",
+  "w": 32,
+  "h": 32
+ },
  "sygaldry-technologies": {
   "file": "sygaldry-technologies.png",
+  "w": 180,
+  "h": 180
+ },
+ "synchronyfinancial-wd5-careers": {
+  "file": "synchronyfinancial-wd5-careers.png",
+  "w": 152,
+  "h": 152
+ },
+ "syndio": {
+  "file": "syndio.png",
   "w": 180,
   "h": 180
  },
@@ -2079,15 +3784,35 @@
   "w": 256,
   "h": 256
  },
+ "tacto": {
+  "file": "tacto.png",
+  "w": 256,
+  "h": 256
+ },
  "tailor": {
   "file": "tailor.png",
   "w": 128,
   "h": 128
  },
+ "taketwo": {
+  "file": "taketwo.png",
+  "w": 64,
+  "h": 64
+ },
  "taktile": {
   "file": "taktile.png",
   "w": 180,
   "h": 180
+ },
+ "talkspace": {
+  "file": "talkspace.png",
+  "w": 256,
+  "h": 256
+ },
+ "tamara": {
+  "file": "tamara.png",
+  "w": 256,
+  "h": 256
  },
  "tamarindbio": {
   "file": "tamarindbio.png",
@@ -2099,8 +3824,28 @@
   "w": 256,
   "h": 256
  },
+ "telli": {
+  "file": "telli.png",
+  "w": 180,
+  "h": 180
+ },
+ "temporal": {
+  "file": "temporal.png",
+  "w": 180,
+  "h": 180
+ },
  "temporaltechnologies": {
   "file": "temporaltechnologies.png",
+  "w": 180,
+  "h": 180
+ },
+ "tensordyne": {
+  "file": "tensordyne.png",
+  "w": 256,
+  "h": 256
+ },
+ "tensorwave": {
+  "file": "tensorwave.png",
   "w": 180,
   "h": 180
  },
@@ -2114,6 +3859,11 @@
   "w": 48,
   "h": 48
  },
+ "thebotcompany": {
+  "file": "thebotcompany.png",
+  "w": 180,
+  "h": 180
+ },
  "thetradedesk": {
   "file": "thetradedesk.png",
   "w": 256,
@@ -2123,6 +3873,16 @@
   "file": "thinkingmachines.png",
   "w": 180,
   "h": 180
+ },
+ "thndr": {
+  "file": "thndr.png",
+  "w": 180,
+  "h": 180
+ },
+ "thoughtworks": {
+  "file": "thoughtworks.png",
+  "w": 144,
+  "h": 144
  },
  "tide": {
   "file": "tide.png",
@@ -2164,10 +3924,20 @@
   "w": 180,
   "h": 180
  },
+ "toptal": {
+  "file": "toptal.png",
+  "w": 180,
+  "h": 180
+ },
  "torcrobotics": {
   "file": "torcrobotics.png",
   "w": 300,
   "h": 300
+ },
+ "tracelabs": {
+  "file": "tracelabs.png",
+  "w": 256,
+  "h": 256
  },
  "tractian": {
   "file": "tractian.png",
@@ -2184,6 +3954,11 @@
   "w": 180,
   "h": 180
  },
+ "tripactions": {
+  "file": "tripactions.png",
+  "w": 128,
+  "h": 128
+ },
  "trm-labs": {
   "file": "trm-labs.png",
   "w": 256,
@@ -2193,6 +3968,11 @@
   "file": "trueanomalyinc.png",
   "w": 256,
   "h": 256
+ },
+ "truecaller": {
+  "file": "truecaller.png",
+  "w": 192,
+  "h": 192
  },
  "truelayer": {
   "file": "truelayer.png",
@@ -2219,6 +3999,16 @@
   "w": 256,
   "h": 256
  },
+ "turbopuffer": {
+  "file": "turbopuffer.png",
+  "w": 514,
+  "h": 514
+ },
+ "turgon-ai": {
+  "file": "turgon-ai.png",
+  "w": 180,
+  "h": 180
+ },
  "turing": {
   "file": "turing.png",
   "w": 48,
@@ -2239,8 +4029,33 @@
   "w": 180,
   "h": 180
  },
+ "typeform": {
+  "file": "typeform.png",
+  "w": 256,
+  "h": 256
+ },
  "udio": {
   "file": "udio.png",
+  "w": 256,
+  "h": 256
+ },
+ "uipath": {
+  "file": "uipath.png",
+  "w": 256,
+  "h": 256
+ },
+ "ultralytics": {
+  "file": "ultralytics.svg",
+  "w": 512,
+  "h": 437
+ },
+ "uniphore-wd503-uniphore": {
+  "file": "uniphore-wd503-uniphore.png",
+  "w": 180,
+  "h": 180
+ },
+ "unitary": {
+  "file": "unitary.png",
   "w": 256,
   "h": 256
  },
@@ -2253,6 +4068,11 @@
   "file": "usul.png",
   "w": 1080,
   "h": 1080
+ },
+ "v7labs-com": {
+  "file": "v7labs-com.png",
+  "w": 256,
+  "h": 256
  },
  "vannevarlabs": {
   "file": "vannevarlabs.svg",
@@ -2269,8 +4089,28 @@
   "w": 180,
   "h": 180
  },
+ "vast": {
+  "file": "vast.png",
+  "w": 256,
+  "h": 256
+ },
+ "vectara": {
+  "file": "vectara.png",
+  "w": 512,
+  "h": 512
+ },
+ "vendelux": {
+  "file": "vendelux.png",
+  "w": 48,
+  "h": 48
+ },
  "vercel": {
   "file": "vercel.png",
+  "w": 256,
+  "h": 256
+ },
+ "verisign": {
+  "file": "verisign.png",
   "w": 256,
   "h": 256
  },
@@ -2279,13 +4119,28 @@
   "w": 256,
   "h": 256
  },
+ "verkada": {
+  "file": "verkada.png",
+  "w": 180,
+  "h": 180
+ },
  "version1": {
   "file": "version1.png",
   "w": 180,
   "h": 180
  },
+ "virtahealth": {
+  "file": "virtahealth.png",
+  "w": 256,
+  "h": 256
+ },
  "virtu": {
   "file": "virtu.png",
+  "w": 180,
+  "h": 180
+ },
+ "vivodyne": {
+  "file": "vivodyne.png",
   "w": 180,
   "h": 180
  },
@@ -2314,6 +4169,16 @@
   "w": 180,
   "h": 180
  },
+ "watershed": {
+  "file": "watershed.png",
+  "w": 180,
+  "h": 180
+ },
+ "waymo": {
+  "file": "waymo.png",
+  "w": 256,
+  "h": 256
+ },
  "wayve": {
   "file": "wayve.png",
   "w": 180,
@@ -2334,8 +4199,28 @@
   "w": 256,
   "h": 256
  },
+ "weride": {
+  "file": "weride.png",
+  "w": 48,
+  "h": 48
+ },
  "westmonroe4": {
   "file": "westmonroe4.png",
+  "w": 64,
+  "h": 64
+ },
+ "wheel": {
+  "file": "wheel.png",
+  "w": 180,
+  "h": 180
+ },
+ "whoop": {
+  "file": "whoop.png",
+  "w": 256,
+  "h": 256
+ },
+ "wing": {
+  "file": "wing.png",
   "w": 64,
   "h": 64
  },
@@ -2344,10 +4229,25 @@
   "w": 180,
   "h": 180
  },
+ "withplum": {
+  "file": "withplum.png",
+  "w": 96,
+  "h": 96
+ },
  "wolt": {
   "file": "wolt.png",
   "w": 180,
   "h": 180
+ },
+ "wordsmith": {
+  "file": "wordsmith.png",
+  "w": 180,
+  "h": 180
+ },
+ "workato": {
+  "file": "workato.png",
+  "w": 194,
+  "h": 194
  },
  "workiva-wd503-careers": {
   "file": "workiva-wd503-careers.png",
@@ -2363,6 +4263,16 @@
   "file": "worldlabs.png",
   "w": 48,
   "h": 48
+ },
+ "woven-by-toyota": {
+  "file": "woven-by-toyota.png",
+  "w": 180,
+  "h": 180
+ },
+ "wpp": {
+  "file": "wpp.png",
+  "w": 180,
+  "h": 180
  },
  "wrike": {
   "file": "wrike.png",
@@ -2384,6 +4294,11 @@
   "w": 256,
   "h": 256
  },
+ "xapien": {
+  "file": "xapien.png",
+  "w": 180,
+  "h": 180
+ },
  "xebiacee": {
   "file": "xebiacee.png",
   "w": 180,
@@ -2394,8 +4309,18 @@
   "w": 512,
   "h": 503
  },
+ "xsolla": {
+  "file": "xsolla.png",
+  "w": 48,
+  "h": 48
+ },
  "xtxmarketstechnologies": {
   "file": "xtxmarketstechnologies.png",
+  "w": 180,
+  "h": 180
+ },
+ "youcom": {
+  "file": "youcom.png",
   "w": 180,
   "h": 180
  },
@@ -2406,6 +4331,16 @@
  },
  "zeit-ai": {
   "file": "zeit-ai.png",
+  "w": 256,
+  "h": 256
+ },
+ "zensors": {
+  "file": "zensors.png",
+  "w": 256,
+  "h": 256
+ },
+ "zetaglobal": {
+  "file": "zetaglobal.png",
   "w": 256,
   "h": 256
  },
@@ -2423,6 +4358,16 @@
   "file": "zip.png",
   "w": 256,
   "h": 256
+ },
+ "zocdoc": {
+  "file": "zocdoc.png",
+  "w": 256,
+  "h": 256
+ },
+ "zoominfo": {
+  "file": "zoominfo.png",
+  "w": 512,
+  "h": 512
  },
  "zoox": {
   "file": "zoox.png",
