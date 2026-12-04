@@ -761,7 +761,9 @@ Aviator,ashby,aviator,aviator.co,early,paused
 Avoca,ashby,avoca,avoca.ai,growth
 Bild AI,ashby,bild-ai,bild.ai,early
 Bland AI,ashby,bland,bland.com,growth
-Blaxel,ashby,blaxel,blaxel.ai,early
+# retired 2026-12-04: acquired by Modal (Sep 2026); ashby board now 404. Modal
+# is listed above -- there is no separate board left to poll.
+#Blaxel,ashby,blaxel,blaxel.ai,early
 Bretton AI,ashby,brettonai,bretton.com,growth
 Browserbase,ashby,browserbase,browserbase.com,growth
 Bunkerhill Health,ashby,bunkerhillhealth,bunkerhillhealth.com,growth
@@ -834,7 +836,9 @@ Minerva,ashby,minerva,tryminerva.ai,early
 Mintlify,ashby,mintlify,mintlify.com,growth
 # dead 2026-08-01: ashby board 404 (no replacement board found)
 #Miso,ashby,miso,miso.kr,growth
-Moss,ashby,moss,moss.dev,early
+# fixed 2026-12-04: ashby:moss is the Berlin spend-management company Moss
+# (getmoss.com -- the domain its own postings link), not moss.dev.
+Moss,ashby,moss,getmoss.com,early
 Normal Computing,ashby,normalcomputing,normalcomputing.ai,early
 Numeric,ashby,numeric,numeric.io,early
 OneSchema,ashby,oneschema,oneschema.co,early
@@ -1706,3 +1710,122 @@ Uniphore,workday,uniphore:wd503:Uniphore,uniphore.com,late
 EWOR,teamtailor,eworgmbh,ewor.com,growth
 # --- personio (2026-08-15 AI additions) ---
 Carbmee,personio,carbmee,carbmee.com,growth
+
+# ===========================================================================
+# AI-first additions, 2026-12-04 (H2-2026 funding coverage: name.ai and
+# presspool weekly round-ups, neolab trackers, TechCrunch unicorn list).
+# Every board was fetched live and identity-checked against its own posting
+# copy (the company name has to appear in the text). Domains were checked by
+# loading each site; left blank where no site could be confirmed. Dropped as
+# an impostor: lever:basis (a media-buying agency).
+# ===========================================================================
+# --- neolabs / frontier research (2026-12 additions) ---
+Mirendil,ashby,mirendil,mirendil.com,early
+Humans&,ashby,humans-and,humansand.ai,early
+Ineffable Intelligence,ashby,ineffable,ineffable.ai,early
+AMI Labs,ashby,ami,amilabs.xyz,early
+Inherent,ashby,inherent,inherentlabs.ai,early
+General Intuition,ashby,generalintuition-medal,generalintuition.com,early
+Sakana AI,workable,sakana-ai,sakana.ai,growth
+Zyphra,ashby,zyphra,zyphra.com,early
+Mechanize,ashby,mechanize,mechanize.work,early
+Hiverge,ashby,hiverge,hiverge.ai,early
+# --- infra / inference / chips (2026-12 additions) ---
+Luminal,ashby,luminal,luminal.com,early
+General Compute,ashby,generalcompute,generalcompute.com,early
+GMI Cloud,ashby,gmi-cloud,gmicloud.ai,growth
+webAI,ashby,webai,webai.com,growth
+# --- robotics / physical AI / defence (2026-12 additions) ---
+Generalist AI,ashby,generalist,generalistai.com,growth
+Harmattan AI,ashby,harmattan-ai,harmattan.ai,growth
+Hark,greenhouse,hark,hark.com,early
+Agon,ashby,agon,agon.com,early
+# --- AI-native apps / agents (2026-12 additions) ---
+Genspark,ashby,genspark,genspark.ai,growth
+Town,ashby,town,town.com,growth
+Armadin,ashby,armadin,armadin.com,growth
+Rillet,ashby,rillet,rillet.com,growth
+Crosby,ashby,crosby,crosby.ai,early
+Alecto,ashby,alecto,alectolegal.com,early
+
+# ===========================================================================
+# UK / Europe AI additions, 2026-12-04 (Sifted AI 100 2026 + H2-2026 funding
+# coverage: Sifted, EU-Startups, Tech.eu, Vestbee, AI Founders UK). Pure-play
+# and vertical AI ("AI for X"). Every board fetched live and identity-checked
+# against its own posting copy (company name or bare domain in the text).
+# Dropped as impostors: ashby:harmonic (is Harmonic AI, already listed, not
+# Harmonic Security), recruitee:viktor (Rotterdam VIKTOR, not Warsaw Viktor),
+# lever:mimic (Palo Alto), ashby:supa (Bangalore, not the UK proptech),
+# ashby:light (Austin, no fintech copy), personio:velatir / personio:dyad /
+# personio:nevis (Personio stock sample boards).
+# ===========================================================================
+# --- UK: pure-play / infra (2026-12 additions) ---
+Callosum,ashby,callosum,callosum.com,early
+Conduct,ashby,conduct,conduct.ai,early
+Edra,ashby,edra,edra.ai,early
+Runware,workable,runware,runware.ai,early
+Geordie AI,ashby,geordieai,geordie.ai,early
+BeyondMath,ashby,beyondmath,beyondmath.com,early
+Salience Labs,ashby,salience-labs,saliencelabs.ai,growth
+Boltz,ashby,boltz,boltz.com,early
+Valarian,lever,valarian,valarian.com,early
+# --- UK: vertical AI (2026-12 additions) ---
+Tem,ashby,tem,tem.energy,growth
+Dwelly,greenhouse,dwelly,dwelly.group,growth
+Swap,ashby,swap,swap-commerce.com,growth
+Jack & Jill,ashby,jack-jill,jackandjill.ai,early
+Sona,ashby,sona,sona.ai,growth
+Nevis,ashby,nevis,,early
+Magentic,ashby,magentic,magentic.com,early
+Electric Twin,ashby,electric-twin,electrictwin.com,early
+Lupa,ashby,lupapets,lupapets.com,early
+Frontier Health,ashby,frontier-health,frontierhealth.ai,early
+Capsa AI,ashby,capsa,capsa.ai,early
+Ancep,ashby,ancep,ancep.com,early
+Artificial Labs,ashby,artificial,artificial.io,growth
+Elyos AI,ashby,elyos,elyos.ai,early
+Stacks,ashby,stacks,stacks.ai,early
+Paid,ashby,paid,paid.ai,early
+Airspeed,ashby,airspeed,goairspeed.com,early
+Semble,bamboohr,semble,semble.io,growth
+Isembard,ashby,isembard,isembard.com,growth
+Cambridge Aerospace,ashby,cambridge-aerospace,cambridgeaerospace.com,growth
+# --- Europe: pure-play / infra (2026-12 additions) ---
+Remanence,ashby,remanence,,early
+Reson8,ashby,reson8,,early
+Verda,ashby,verda,verda.com,growth
+Rerun,ashby,rerun,rerun.io,early
+Kestra,ashby,kestra,kestra.io,early
+Microagi,ashby,microagi,microagi.ai,early
+# --- Europe: vertical AI (2026-12 additions) ---
+Tandem Health,ashby,tandem-health,tandemhealth.ai,growth
+Alta Ares,ashby,alta-ares,altaares.com,early
+Peec AI,ashby,peec,peec.ai,early
+Endra,ashby,endra,endra.ai,early
+Lexroom,ashby,lexroom,lexroom.ai,growth
+Fonio.ai,ashby,fonio,fonio.ai,early
+Maki,ashby,maki,makipeople.com,early
+Duna,ashby,duna,duna.com,early
+Duvo,ashby,duvo,duvo.ai,early
+Cortea,ashby,cortea,cortea.ai,early
+Spektr,greenhouse,spektr,spektr.com,early
+Lio,ashby,lio,lio.ai,early
+Manex,ashby,manex,manex.ai,early
+Uncovr,ashby,uncovr,uncovr.ai,early
+Orakl Oncology,ashby,orakloncology,orakl-oncology.com,early
+Rivia,ashby,rivia,rivia.com,early
+Neno,ashby,neno,neno.co,early
+Wonderful,ashby,wonderful,wonderful.ai,growth
+Almetra,ashby,almetra,almetra.ai,early
+Qevlar AI,teamtailor,qevlar-1721317262,qevlar.com,early
+SPREAD AI,personio,spread-gmbh,spread.ai,growth
+# --- boards found from company careers pages (second pass) (2026-12 additions) ---
+SolveAI,ashby,solve.ai,solve.ai,early
+Sunrise Robotics,ashby,sunrise,sunriserobotics.co,early
+Stark,greenhouse,skdse,stark-defence.com,growth
+Quantum Systems,recruitee,quantumsystemsgmbh,quantum-systems.com,late
+Vertical Compute,recruitee,verticalcompute,verticalcompute.com,early
+Flexion,workable,flexion-robotics,flexion.ai,early
+Helical,workable,helical,helical.bio,early
+Six Robotics,teamtailor,sixrobotics,sixrobotics.com,early
+Paraglide,teamtailor,paraglide,paraglide.ai,early
