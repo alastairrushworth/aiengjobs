@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-02",
-      "pickedAt": "2026-11-03T00:45:43.658Z",
-      "slugs": [
-        "astrazeneca-wd3-careers-principal-ai-engineer-evinova-bfcb32",
-        "workday-wd5-workday-senior-ai-evaluation-engineer-cicd-platform-c3a374",
-        "traba-senior-software-engineer-ai-agents-1025ad",
-        "deepgram-research-staff-llms-emea-remote-d8a294",
-        "anthropic-research-engineer-scientist-pre-training-205720"
-      ]
-    },
-    {
       "date": "2026-11-03",
       "pickedAt": "2026-11-04T02:09:44.529Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "sumologic-senior-software-engineer-i-0cfd20",
         "nagarro1-associate-principal-engineer-ai-architect-49083c",
         "spacex-sr-model-engineer-rl-training-framework-d6e68c"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "pickedAt": "2026-12-04T01:34:59.132Z",
+      "slugs": [
+        "endava-senior-ai-engineer-85edee",
+        "endava-senior-ai-engineer-f5adba",
+        "endava-senior-ai-engineer-714d96",
+        "endava-senior-ai-engineer-8f7069",
+        "endava-senior-ai-engineer-8ab7b3"
       ]
     }
   ]
