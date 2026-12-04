@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-03",
-      "pickedAt": "2026-11-04T02:09:44.529Z",
-      "slugs": [
-        "sambanovasystems-machine-learning-engineer-new-grad-2b19de",
-        "statestreet-wd1-global-data-scientist-assistant-manager-b8c0a1",
-        "citi-wd5-2-senior-ai-and-machine-learning-engineer-assistant-vice-president-1cc91f",
-        "version1-ai-engineer-481c59",
-        "mastercard-wd1-corporatecareers-senior-ai-engineer-044f72"
-      ]
-    },
-    {
       "date": "2026-11-04",
       "pickedAt": "2026-11-05T01:50:04.882Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "endava-senior-ai-engineer-714d96",
         "endava-senior-ai-engineer-8f7069",
         "endava-senior-ai-engineer-8ab7b3"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "pickedAt": "2026-12-04T09:03:19.352Z",
+      "slugs": [
+        "mistral-ai-applied-scientist-frontier-post-training-def6d2",
+        "sendbird-senior-machine-learning-engineer-324435",
+        "sierra-strategist-lead-agent-development-ec1957",
+        "zoox-machine-learning-engineer-behavior-integration-2e3e52",
+        "doordashusa-director-of-engineering-search-05539e"
       ]
     }
   ]
