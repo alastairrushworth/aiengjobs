@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-04",
-      "pickedAt": "2026-11-05T01:50:04.882Z",
-      "slugs": [
-        "servicenow-staff-machine-learning-engineer-81b8a7",
-        "servicenow-staff-research-engineer-scientist-dfab70",
-        "tripactions-ai-architect-76b637",
-        "capitalone-wd12-capital-one-ai-engineer-5-d3dd86",
-        "tripactions-ai-architect-a14ec1"
-      ]
-    },
-    {
       "date": "2026-11-05",
       "pickedAt": "2026-11-06T01:48:33.985Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "sierra-strategist-lead-agent-development-ec1957",
         "zoox-machine-learning-engineer-behavior-integration-2e3e52",
         "doordashusa-director-of-engineering-search-05539e"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "pickedAt": "2026-12-05T23:59:13.955Z",
+      "slugs": [
+        "salesforce-wd12-external-career-site-senior-software-engineer-agentic-ai-and-machine-learning-8407d2",
+        "verizon-wd12-verizon-careers-forward-deployed-ai-engineer-a6faf4",
+        "capitalone-wd12-capital-one-ai-engineer-5-genai-platform-services-71ae06",
+        "verizon-wd12-verizon-careers-forward-deployed-ai-engineer-f20ac7",
+        "capitalone-wd12-capital-one-ai-engineer-5-fm-hosting-llm-inference-a86b02"
       ]
     }
   ]
