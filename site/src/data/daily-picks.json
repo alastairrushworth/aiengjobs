@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-05",
-      "pickedAt": "2026-11-06T01:48:33.985Z",
-      "slugs": [
-        "servicenow-senior-software-engineer-agentic-platform-moveworks-e33dfa",
-        "anthropic-research-scientist-discovery-engineering-applied-sciences-6c80a6",
-        "capitalone-wd12-capital-one-ai-engineer-4-ai-safety-and-multimodal-5350b2",
-        "salesforce-wd12-external-career-site-principal-member-of-technical-staff-pmts-staff-software-engineer-a-36b2f9",
-        "palantir-software-engineer-internship-sovereign-ai-systems-fec34d"
-      ]
-    },
-    {
       "date": "2026-11-06",
       "pickedAt": "2026-11-07T02:15:32.860Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "capitalone-wd12-capital-one-ai-engineer-5-genai-platform-services-71ae06",
         "verizon-wd12-verizon-careers-forward-deployed-ai-engineer-f20ac7",
         "capitalone-wd12-capital-one-ai-engineer-5-fm-hosting-llm-inference-a86b02"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "pickedAt": "2026-12-06T23:46:20.536Z",
+      "slugs": [
+        "capitalone-wd12-capital-one-staff-ai-engineer-remote-eligible-eb4965",
+        "capitalone-wd12-capital-one-senior-staff-ai-engineer-sr-director-ic-analysis-platform-c55fef",
+        "capitalone-wd12-capital-one-staff-ai-engineer-remote-eligible-68b0b3",
+        "verizon-wd12-verizon-careers-engr-ii-cslt-ai-science-0c271c",
+        "grab-senior-data-scientist-9f26ec"
       ]
     }
   ]
