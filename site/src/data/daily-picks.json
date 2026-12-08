@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-06",
-      "pickedAt": "2026-11-07T02:15:32.860Z",
-      "slugs": [
-        "servicenow-staff-machine-learning-engineer-58d6fe",
-        "cisco-wd5-cisco-careers-software-engineer-ai-agentic-systems-a8fa3c",
-        "capitalone-wd12-capital-one-ai-engineer-5-ai-foundations-evaluations-and-agentic-workflows-dcd7c3",
-        "clickup-senior-ai-developer-eafbe3",
-        "fractal-wd1-careers-senior-gen-ai-engineer-2a2687"
-      ]
-    },
-    {
       "date": "2026-11-07",
       "pickedAt": "2026-11-08T00:03:12.171Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "capitalone-wd12-capital-one-staff-ai-engineer-remote-eligible-68b0b3",
         "verizon-wd12-verizon-careers-engr-ii-cslt-ai-science-0c271c",
         "grab-senior-data-scientist-9f26ec"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "pickedAt": "2026-12-08T01:12:25.820Z",
+      "slugs": [
+        "anthropic-research-engineer-visual-safety-7cede3",
+        "capitalone-wd12-capital-one-ai-engineer-5-ai-foundations-agentic-systems-and-personalization-7ebf50",
+        "capitalone-wd12-capital-one-ai-engineer-5-ai-foundations-b6231e",
+        "xebiacee-lead-ai-engineer-740584",
+        "capitalone-wd12-capital-one-ai-engineer-4-ai-foundations-agentic-systems-and-personalization-91dab0"
       ]
     }
   ]
