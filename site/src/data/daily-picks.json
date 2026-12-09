@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-07",
-      "pickedAt": "2026-11-08T00:03:12.171Z",
-      "slugs": [
-        "xai-sr-model-engineer-imagine-36ed84",
-        "servicenow-forward-deployed-solution-engineer-applied-ai-fde-b0fa12",
-        "tmobile-wd1-external-sr-manager-machine-learning-674e83",
-        "42dot-sr-software-integration-engineer-autonomy-cef713",
-        "42dot-software-integration-engineer-autonomy-16b805"
-      ]
-    },
-    {
       "date": "2026-11-08",
       "pickedAt": "2026-11-08T23:59:07.329Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "capitalone-wd12-capital-one-ai-engineer-5-ai-foundations-b6231e",
         "xebiacee-lead-ai-engineer-740584",
         "capitalone-wd12-capital-one-ai-engineer-4-ai-foundations-agentic-systems-and-personalization-91dab0"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "pickedAt": "2026-12-09T01:28:56.367Z",
+      "slugs": [
+        "pigment-senior-genai-engineer-ai-backbone-community-65462e",
+        "anthropic-staff-software-engineer-multi-agent-systems-5b23fe",
+        "artefact-director-ai-applied-engineering-723244",
+        "suno-machine-learning-scientist-65c48e",
+        "pigment-senior-genai-engineer-uk-246de0"
       ]
     }
   ]
