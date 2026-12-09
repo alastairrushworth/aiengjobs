@@ -10,13 +10,13 @@
   },
   "dependencies": {
     "@aiengjobs/shared": "*",
-    "astro": "^7.4.13"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@fontsource/inter": "^5.3.0",
     "@resvg/resvg-js": "^2.6.2",
-    "satori": "^0.63.2",
+    "satori": "^0.64.3",
     "typescript": "^6.0.3"
   }
 }
