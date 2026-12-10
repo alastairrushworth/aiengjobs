@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-08",
-      "pickedAt": "2026-11-08T23:59:07.329Z",
-      "slugs": [
-        "anthropic-research-engineer-cybersecurity-rl-7b1f86",
-        "withplum-staff-ai-engineer-2b4e9b",
-        "shieldai-engineer-i-software-perception-new-grad-6135-077005",
-        "cisco-wd5-cisco-careers-principal-engineer-software-security-hybrid-29b724",
-        "xai-lead-engineer-ai-infrastructure-c-c-f50dd5"
-      ]
-    },
-    {
       "date": "2026-11-09",
       "pickedAt": "2026-11-10T01:40:10.027Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "artefact-director-ai-applied-engineering-723244",
         "suno-machine-learning-scientist-65c48e",
         "pigment-senior-genai-engineer-uk-246de0"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "pickedAt": "2026-12-10T01:26:55.449Z",
+      "slugs": [
+        "salesforce-wd12-external-career-site-senior-member-of-technical-staff-ai-research-smts-1d324f",
+        "spacex-ai-software-engineer-starship-launch-engineering-dd72a1",
+        "nubank-staff-engineer-ai-agents-ce6178",
+        "nubank-staff-engineer-ai-agents-f7cd1a",
+        "salesforce-wd12-external-career-site-software-engineering-smts-836706"
       ]
     }
   ]
