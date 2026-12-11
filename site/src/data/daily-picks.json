@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-09",
-      "pickedAt": "2026-11-10T01:40:10.027Z",
-      "slugs": [
-        "datadog-senior-ai-research-engineer-llm-training-inference-infrastructure-4d30f6",
-        "gsk-wd5-gskcareers-associate-director-ai-ml-and-cloud-security-ai-agent-engineering-13ca4f",
-        "astrazeneca-wd3-careers-director-ai-ml-641bd2",
-        "datadog-senior-ai-research-engineer-gpu-systems-kernels-1ad174",
-        "anthropic-staff-software-engineer-safeguards-evals-620031"
-      ]
-    },
-    {
       "date": "2026-11-10",
       "pickedAt": "2026-11-11T01:58:12.698Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "nubank-staff-engineer-ai-agents-ce6178",
         "nubank-staff-engineer-ai-agents-f7cd1a",
         "salesforce-wd12-external-career-site-software-engineering-smts-836706"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "pickedAt": "2026-12-11T01:51:06.752Z",
+      "slugs": [
+        "career-schwab-ai-researcher-ai-x-aa97b7",
+        "capitalone-wd12-capital-one-ai-engineer-5-fm-hosting-llm-inference-4d0865",
+        "artefact-ai-strategies-6d1279",
+        "artefact-ai-applied-engineer-58d7cf",
+        "waymo-research-scientist-world-action-model-8db9b8"
       ]
     }
   ]
