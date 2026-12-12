@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-10",
-      "pickedAt": "2026-11-11T01:58:12.698Z",
-      "slugs": [
-        "anthropic-c-research-engineer-discovery-82ea89",
-        "lilasciences-ml-research-engineer-performance-optimization-631ef5",
-        "turing-ml-ai-engineer-3acc9b",
-        "lilasciences-ml-research-scientist-environments-harnesses-f615a7",
-        "lilasciences-ml-research-scientist-scientific-evaluations-d50ec2"
-      ]
-    },
-    {
       "date": "2026-11-11",
       "pickedAt": "2026-11-12T01:18:15.779Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "artefact-ai-strategies-6d1279",
         "artefact-ai-applied-engineer-58d7cf",
         "waymo-research-scientist-world-action-model-8db9b8"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "pickedAt": "2026-12-12T01:14:45.378Z",
+      "slugs": [
+        "temporal-senior-software-engineer-ai-foundations-agent-optimization-61f13f",
+        "anthropic-staff-software-engineer-multi-agent-systems-1ca26d",
+        "capitalone-wd12-capital-one-ai-engineer-5-mlx-agentic-ai-gen-ai-platform-services-7d984c",
+        "capitalone-wd12-capital-one-senior-staff-ai-engineer-genai-platform-services-886892",
+        "capitalone-wd12-capital-one-senior-staff-ai-engineer-emp-training-fd5d90"
       ]
     }
   ]
