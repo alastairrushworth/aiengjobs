@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-11",
-      "pickedAt": "2026-11-12T01:18:15.779Z",
-      "slugs": [
-        "motorway-senior-generative-ai-engineer-89a0c4",
-        "adobe-wd5-external-experienced-sr-machine-learning-engineer-6d4d30",
-        "snorkelai-senior-software-engineer-59fc1d",
-        "verizon-wd12-verizon-careers-sr-engr-cslt-ai-science-59c95f",
-        "nagarro1-principal-engineer-data-science-0b7494"
-      ]
-    },
-    {
       "date": "2026-11-12",
       "pickedAt": "2026-11-13T00:51:19.821Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "capitalone-wd12-capital-one-ai-engineer-5-mlx-agentic-ai-gen-ai-platform-services-7d984c",
         "capitalone-wd12-capital-one-senior-staff-ai-engineer-genai-platform-services-886892",
         "capitalone-wd12-capital-one-senior-staff-ai-engineer-emp-training-fd5d90"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "pickedAt": "2026-12-12T23:45:37.959Z",
+      "slugs": [
+        "ciandt-job-33017-principal-ai-engineer-5f99b9",
+        "signal-ai-senior-ai-native-engineer-a6511a",
+        "salesforce-wd12-external-career-site-data-scientist-architect-security-risk-assurance-6c70a9",
+        "twilio-software-engineer-l2-1a8b25",
+        "twilio-machine-learning-engineer-l2-c0949c"
       ]
     }
   ]
