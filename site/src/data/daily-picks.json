@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-12",
-      "pickedAt": "2026-11-13T00:51:19.821Z",
-      "slugs": [
-        "verizon-wd12-verizon-careers-ai-engineer-genai-and-agentic-ai-e75ba7",
-        "hackerrank-senior-deep-learning-research-engineer-d7ceb4",
-        "databricks-sr-research-scientist-agent-flywheel-b99dc2",
-        "tensordyne-senior-software-engineer-inference-performance-9e7589",
-        "writer-staff-sr-staff-principal-ai-research-scientist-c303cd"
-      ]
-    },
-    {
       "date": "2026-11-13",
       "pickedAt": "2026-11-14T01:28:11.469Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "salesforce-wd12-external-career-site-data-scientist-architect-security-risk-assurance-6c70a9",
         "twilio-software-engineer-l2-1a8b25",
         "twilio-machine-learning-engineer-l2-c0949c"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "pickedAt": "2026-12-13T23:50:16.048Z",
+      "slugs": [
+        "hinge-health-senior-ai-scientist-60195c",
+        "verizon-wd12-verizon-careers-engr-ii-ai-science-81787f",
+        "torq-lead-security-research-engineer-db2c74",
+        "capitalone-wd12-capital-one-ai-engineer-3-afd27d",
+        "salesforce-wd12-external-career-site-senior-offensive-ai-security-researcher-ece4e9"
       ]
     }
   ]
