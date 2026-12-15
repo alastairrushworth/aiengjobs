@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-13",
-      "pickedAt": "2026-11-14T01:28:11.469Z",
-      "slugs": [
-        "servicenow-staff-ai-engineer-agentic-ai-harness-quality-moveworks-ac044e",
-        "servicenow-senior-software-engineer-agentic-platform-moveworks-bd4cac",
-        "snorkelai-research-scientist-open-benchmarks-red-team-8780f2",
-        "expedia-wd108-search-machine-learning-scientist-iii-agentic-experiences-085436",
-        "capitalone-wd12-capital-one-ai-engineer-3-ai-foundations-ca34d6"
-      ]
-    },
-    {
       "date": "2026-11-14",
       "pickedAt": "2026-11-15T00:05:40.544Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "torq-lead-security-research-engineer-db2c74",
         "capitalone-wd12-capital-one-ai-engineer-3-afd27d",
         "salesforce-wd12-external-career-site-senior-offensive-ai-security-researcher-ece4e9"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "pickedAt": "2026-12-15T01:07:21.161Z",
+      "slugs": [
+        "instacart-senior-software-engineer-ii-enterprise-ai-40651f",
+        "instacart-senior-software-engineer-ii-enterprise-ai-68cd49",
+        "checkr-senior-machine-learning-engineer-665ed6",
+        "cognism-applied-scientist-iii-12e8c8",
+        "mirage-software-engineer-agents-5c6cfd"
       ]
     }
   ]
