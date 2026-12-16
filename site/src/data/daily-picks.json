@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-14",
-      "pickedAt": "2026-11-15T00:05:40.544Z",
-      "slugs": [
-        "mirage-software-engineer-agents-6da17d",
-        "truveta-director-of-engineering-intelligence-platform-applications-a6ea1e",
-        "toast-principal-machine-learning-engineer-vision-ai-32c8cf",
-        "toast-staff-machine-learning-engineer-vision-ai-aaa46d",
-        "cisco-wd5-cisco-careers-ai-safety-reasoning-engineer-reasoning-transparency-bd668f"
-      ]
-    },
-    {
       "date": "2026-11-15",
       "pickedAt": "2026-11-15T23:48:47.960Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "checkr-senior-machine-learning-engineer-665ed6",
         "cognism-applied-scientist-iii-12e8c8",
         "mirage-software-engineer-agents-5c6cfd"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "pickedAt": "2026-12-16T01:26:03.146Z",
+      "slugs": [
+        "dyna-robotics-software-engineer-ai-agents-9e5398",
+        "inferact-member-of-technical-staff-post-training-infrastructure-7c9100",
+        "asos-senior-ai-engineer-8afe1b",
+        "mistral-ai-ai-scientist-ai4science-domain-experts-e79618",
+        "knowtex-senior-machine-learning-engineer-llm-s-6647cc"
       ]
     }
   ]
