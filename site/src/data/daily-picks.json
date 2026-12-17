@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-15",
-      "pickedAt": "2026-11-15T23:48:47.960Z",
-      "slugs": [
-        "perplexity-member-of-technical-staff-ai-software-engineer-agent-engine-1e9b1f",
-        "netic-software-engineer-product-ad7e7d",
-        "netic-software-engineer-infrastructure-44d712",
-        "photoroom-product-ml-engineer-cd2dbb",
-        "airwallex-senior-software-engineer-data-platform-ai-enablement-a230cb"
-      ]
-    },
-    {
       "date": "2026-11-16",
       "pickedAt": "2026-11-17T01:13:58.979Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "asos-senior-ai-engineer-8afe1b",
         "mistral-ai-ai-scientist-ai4science-domain-experts-e79618",
         "knowtex-senior-machine-learning-engineer-llm-s-6647cc"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "pickedAt": "2026-12-17T01:21:19.685Z",
+      "slugs": [
+        "uipath-senior-applied-scientist-0cafad",
+        "arizeai-head-of-applied-research-de4ad7",
+        "grafanalabs-staff-machine-learning-engineer-ai-models-grafana-ai-ml-usa-remote-bf8d96",
+        "grafanalabs-staff-machine-learning-engineer-ai-models-grafana-ai-ml-spain-remote-e86024",
+        "grafanalabs-staff-machine-learning-engineer-ai-models-grafana-ai-ml-sweden-remote-d09689"
       ]
     }
   ]
