@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-16",
-      "pickedAt": "2026-11-17T01:13:58.979Z",
-      "slugs": [
-        "corti-senior-machine-learning-engineer-9b723f",
-        "servicenow-senior-research-scientist-agent-evaluation-a22bf3",
-        "version1-senior-ai-engineer-73e2b3",
-        "servicenow-ai-platform-engineer-d31822",
-        "coursera-senior-ai-specialist-d8ab77"
-      ]
-    },
-    {
       "date": "2026-11-17",
       "pickedAt": "2026-11-18T01:11:47.762Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "grafanalabs-staff-machine-learning-engineer-ai-models-grafana-ai-ml-usa-remote-bf8d96",
         "grafanalabs-staff-machine-learning-engineer-ai-models-grafana-ai-ml-spain-remote-e86024",
         "grafanalabs-staff-machine-learning-engineer-ai-models-grafana-ai-ml-sweden-remote-d09689"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "pickedAt": "2026-12-18T00:58:31.242Z",
+      "slugs": [
+        "salesforce-wd12-external-career-site-senior-software-engineer-agentic-ai-and-machine-learning-bf94ef",
+        "thetradedesk-staff-applied-scientist-ai-lab-4d004c",
+        "verizon-wd12-verizon-careers-forward-deployed-ai-engineer-92087a",
+        "verizon-wd12-verizon-careers-principal-forward-deployed-ai-engineer-393707",
+        "expedia-wd108-search-senior-applied-scientist-experience-data-and-capabilities-team-ca0239"
       ]
     }
   ]
