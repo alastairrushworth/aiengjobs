@@ -1,17 +1,6 @@
 {
   "picks": [
     {
-      "date": "2026-11-17",
-      "pickedAt": "2026-11-18T01:11:47.762Z",
-      "slugs": [
-        "mistral-ai-research-engineer-reinforcement-learning-systems-788aad",
-        "handshake-senior-applied-ai-engineer-8ba385",
-        "fa-extu-saasfaprod1-fa-ocs-oraclecloud-com-cx-1-senior-software-engineer-akamai-inference-cloud-remote-f431d8",
-        "snowflake-forward-deployed-engineer-frontier-engineering-9c7b5e",
-        "turing-research-engineering-manager-stem-26e75c"
-      ]
-    },
-    {
       "date": "2026-11-18",
       "pickedAt": "2026-11-19T01:34:20.740Z",
       "slugs": [
@@ -324,6 +313,17 @@
         "verizon-wd12-verizon-careers-forward-deployed-ai-engineer-92087a",
         "verizon-wd12-verizon-careers-principal-forward-deployed-ai-engineer-393707",
         "expedia-wd108-search-senior-applied-scientist-experience-data-and-capabilities-team-ca0239"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "pickedAt": "2026-12-19T01:28:10.412Z",
+      "slugs": [
+        "ciandt-job-33012-ai-engineer-299ae8",
+        "verizon-wd12-verizon-careers-senior-agentic-ai-engineer-3b48ae",
+        "frontier-health-senior-research-engineer-979de5",
+        "blossom-health-applied-ai-engineer-093d37",
+        "inferact-member-of-technical-staff-post-training-infrastructure-099194"
       ]
     }
   ]
